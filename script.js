@@ -69,6 +69,22 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
   });
 });
 
+// ----- Phase 0 direkt in ChatGPT / Claude öffnen (Prompt vorausgefüllt) -----
+// Wer die Klammern nicht ausfüllt, wird zuerst nach Thema, Zweck und Fach gefragt.
+const OPEN_AI_URLS = { chatgpt: "https://chatgpt.com/?q=", claude: "https://claude.ai/new?q=" };
+const phase0Pre = document.getElementById("phase0");
+if (phase0Pre) {
+  const openPrompt = phase0Pre.textContent.trim().replace(
+    "Start now with Phase 0.",
+    "If any input above is still in [BRACKETS], first ask me for it in one short message. Then start with Phase 0."
+  );
+  document.querySelectorAll("[data-open-ai]").forEach((a) => {
+    const base = OPEN_AI_URLS[a.dataset.openAi];
+    if (base) a.href = base + encodeURIComponent(openPrompt);
+    a.addEventListener("click", () => track("open_phase0", { version: a.dataset.openAi }));
+  });
+}
+
 // ----- Einblenden beim Scrollen -----
 const reveals = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -175,7 +191,7 @@ const QUELLE = (() => {
   q = (q || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
   return q || "direkt";
 })();
-const KLICK_EREIGNISSE = ["click_buy", "click_free_phase0", "copy_phase0"];
+const KLICK_EREIGNISSE = ["click_buy", "click_free_phase0", "copy_phase0", "open_phase0"];
 
 // Kauf-Klick: GoatCounter immer (Klicks mit Herkunft), Pixel nur mit Einwilligung
 function track(name, data = {}) {
