@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Build a PubMed Search String for Your Thesis</title>
+  <meta name="description" content="Build a PubMed search string step by step: concepts, MeSH terms, free text in [tiab], filters and a known-item test. With a real, tested example string.">
+  <link rel="canonical" href="https://litreviewcoach.com/pubmed-search-string">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to build a PubMed search string for your thesis">
+  <meta property="og:description" content="Seven steps from your question to a tested, documented PubMed string, with a real example.">
+  <meta property="og:image" content="https://litreviewcoach.com/og-image.png">
+  <meta property="og:url" content="https://litreviewcoach.com/pubmed-search-string">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0F1B33">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B33'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='none' stroke='%23F2B35C' stroke-width='3'/%3E%3Cpath d='M19 19l6 6' stroke='%23F2B35C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=2026-12-04d">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to build a PubMed search string for your thesis",
+    "description": "Seven steps from your research question to a tested, documented PubMed search string: concepts, MeSH, free text, filters, known-item test.",
+    "author": {"@type": "Person", "name": "Aron Mußhoff", "description": "Master's student in clinical psychology, founder of Literature Review Coach", "url": "https://litreviewcoach.com/#founder"},
+    "publisher": {"@type": "Organization", "name": "Literature Review Coach", "url": "https://litreviewcoach.com/"},
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "mainEntityOfPage": "https://litreviewcoach.com/pubmed-search-string",
+    "image": "https://litreviewcoach.com/og-image.png"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Literature Review Assistant, start page">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><circle cx="14" cy="14" r="6.5"/><path d="M19 19l6 6"/></svg>
+        <span class="brand-long">Literature Review Assistant</span>
+        <span class="brand-short" aria-hidden="true">LitReview</span>
+      </a>
+      <a class="btn btn-small" data-listing="claude" href="https://buy.stripe.com/3cIeVf79a9Mi5iaf4o0Jq00" target="_blank" rel="noopener">Get it – $4.99</a>
+    </div>
+  </header>
+
+  <main id="main" class="legal guide">
+    <article class="wrap narrow">
+      <p class="kicker">Guide</p>
+      <h1>How to build a PubMed search string for your thesis</h1>
+      <p class="guide-meta">By Aron Mußhoff, master's student in clinical psychology · Last updated 4 December 2026</p>
+
+      <p class="guide-lead">A good PubMed search string has one block for each concept of your question. Inside a block, synonyms are joined with OR. Between the blocks you put AND. Each block has the MeSH term and the free-text words people use in titles and abstracts. Before you trust the string, you test it with papers you already know.</p>
+
+      <h2 id="why">Why not just type your topic?</h2>
+      <p>PubMed translates what you type behind the scenes. That is fine for a first look. For a thesis it is a problem, because you can't say exactly what was searched, and your methods chapter needs exactly that.</p>
+      <p>The example on this page is a real string from my prompt. Topic: high-intensity interval training (HIIT) and fitness in people with type 2 diabetes, for a sport science thesis. You find the full string <a href="#string">further down</a>.</p>
+
+      <h2 id="steps">Seven steps</h2>
+      <ol class="guide-steps">
+        <li>
+          <h3>Split your question into concepts</h3>
+          <p>Write your question down and mark the main ideas. Here there are two: type 2 diabetes and interval training. The outcome (fitness) is left out on purpose. It is described in so many ways that a third AND block easily throws out good papers. You can still sort by outcome when you screen.</p>
+        </li>
+        <li>
+          <h3>Find the MeSH term for each concept</h3>
+          <p>MeSH is the thesaurus PubMed uses to tag papers. Look your concept up in the <a href="https://www.ncbi.nlm.nih.gov/mesh" rel="noopener">MeSH database</a>. Here it is <i>Diabetes Mellitus, Type 2</i> and <i>High-Intensity Interval Training</i>. In the string you write them with <code>[mh]</code>. PubMed then also searches the narrower terms below them.</p>
+          <p>Check when the term was introduced. High-Intensity Interval Training has only been a MeSH term since 2017. Older papers were tagged with something else. And new papers often get no MeSH terms for a while. So MeSH alone is never enough.</p>
+        </li>
+        <li>
+          <h3>Add free-text words</h3>
+          <p>For each concept, collect the words authors really use, like synonyms and abbreviations. Older terms count too. Search them in title and abstract with <code>[tiab]</code>. Put phrases in quotes. A <code>*</code> at the end finds all endings, so <code>"type 2 diabet*"</code> finds diabetes and diabetic. For our diabetes block that means T2DM, NIDDM and <code>"non-insulin-dependent diabet*"</code> too.</p>
+        </li>
+        <li>
+          <h3>Put it together</h3>
+          <p>Each block goes in brackets with OR inside, and the blocks are joined with AND.</p>
+        </li>
+        <li>
+          <h3>Add filters you can defend</h3>
+          <p>The example ends with three filter lines. <code>NOT (animals[mh] NOT humans[mh])</code> removes studies that are only tagged as animal studies. Papers about both stay in. <code>2015:3000[dp]</code> means published from 2015 on. And the language line keeps English and German. Write down why you set each filter. Your supervisor may ask.</p>
+        </li>
+        <li>
+          <h3>Test it</h3>
+          <p>Look at the hit count first: a few dozen is often too narrow for a thesis, and tens of thousands means a block is too loose. Then do a known-item test: take 3 to 5 papers you know belong in your review and check if the string finds them. If one is missing, find out why and fix the string.</p>
+          <p>In the example, the first version had a filter for randomized trials. The known-item test showed that it missed a relevant trial, because its abstract says neither "random*" nor "trial". So the filter came out.</p>
+          <p>PubMed shows you how it read your string under Advanced, in the History and Search Details. One thing you will see there: PubMed treats a hyphen like a space. <code>"high-intensity interval*"</code> and <code>"high intensity interval*"</code> are the same search.</p>
+        </li>
+        <li>
+          <h3>Write it down</h3>
+          <p>Copy the final string into your notes, with the date and the hit count. That is what your methods chapter needs. Run the same string again later and the number will usually have grown.</p>
+        </li>
+      </ol>
+
+      <h2 id="string">The full string</h2>
+      <div class="code-wrap">
+        <div class="code-bar"><span>PubMed · HIIT in type 2 diabetes</span><button class="copy" type="button" data-copy="#pubmed-guide">Copy</button></div>
+        <pre class="code" id="pubmed-guide" data-hl>("Diabetes Mellitus, Type 2"[mh] OR "type 2 diabet*"[tiab] OR "type II diabet*"[tiab] OR T2DM[tiab] OR T2D[tiab] OR NIDDM[tiab] OR "non-insulin-dependent diabet*"[tiab] OR "noninsulin dependent diabet*"[tiab] OR "adult-onset diabet*"[tiab])
+AND
+("High-Intensity Interval Training"[mh] OR "high-intensity interval*"[tiab] OR "high intensity interval*"[tiab] OR HIIT[tiab] OR "interval training"[tiab] OR "interval exercise*"[tiab] OR "intermittent exercise*"[tiab] OR "high-intensity intermittent*"[tiab] OR "sprint interval*"[tiab] OR "aerobic interval*"[tiab] OR REHIT[tiab])
+NOT (animals[mh] NOT humans[mh])
+NOT (mice[ti] OR mouse[ti] OR rat[ti] OR rats[ti] OR murine[ti])
+AND 2015:3000[dp]
+AND (english[la] OR german[la])</pre>
+      </div>
+
+      <h2 id="mesh-only">What MeSH alone misses</h2>
+      <table class="guide-table">
+        <thead><tr><th scope="col">Search in PubMed, from 2015 on</th><th scope="col">Hits</th></tr></thead>
+        <tbody>
+          <tr><td>Only the two MeSH terms</td><td>168</td></tr>
+          <tr><td>Full string (above)</td><td>362</td></tr>
+        </tbody>
+      </table>
+      <p>On 4 December 2026 the two MeSH terms alone, from 2015 on, found 168 papers. The full string found 362. On 30 October it was 355, so new papers keep coming in. More than half of the papers in the full result would be missing with MeSH alone.</p>
+
+      <aside class="guide-cta" aria-labelledby="cta-h">
+        <h2 id="cta-h">How my prompt helps with this</h2>
+        <p>I'm Aron, a master's student in clinical psychology. The literature search for my own master's thesis took most of my semester break, so I turned it into a prompt for ChatGPT and Claude: the Literature Review Assistant. In Phase 3 it builds a string like this for every database you use, each in its own syntax. With web search on, it tests the strings in open databases with real hit counts and runs the known-item test. The searches in licensed databases you run yourself.</p>
+        <div class="guide-cta-actions">
+          <a class="btn btn-cta" data-listing="claude" href="https://buy.stripe.com/3cIeVf79a9Mi5iaf4o0Jq00" target="_blank" rel="noopener">Get the prompt – $4.99</a>
+          <a class="link-arrow" data-free="guide-pubmed" href="/#free">Try Phase 0 free</a>
+        </div>
+      </aside>
+
+      <h2 id="more">More guides</h2>
+      <p><a href="check-chatgpt-references.html">How to check if ChatGPT's references are real</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span data-year>2026</span> Literature Review Assistant</p>
+      <nav aria-label="Legal">
+        <a href="/">Start page</a>
+        <a href="kontakt.html">Contact</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <button class="linklike" type="button" data-cookie-settings hidden>Cookie settings</button>
+      </nav>
+      <p class="fine">Not affiliated with OpenAI, Anthropic or Zotero.</p>
+    </div>
+  </footer>
+
+  <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-labelledby="cookie-h" hidden>
+    <h2 id="cookie-h">Cookies and tracking</h2>
+    <p>With your consent we use the Meta pixel to measure which ads bring visitors. Without consent, we only count visits anonymously, without cookies. Details in the <a href="datenschutz.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost" type="button" data-consent="no">Reject</button>
+      <button class="btn btn-ghost" type="button" data-consent="yes">Accept</button>
+    </div>
+  </div>
+
+  <script src="script.js?v=2026-12-04d"></script>
+</body>
+</html>

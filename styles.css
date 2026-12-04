@@ -460,3 +460,8 @@ sup.fn a { text-decoration: none; font-weight: 600; }
 .guide .flag { font: 600 .8em var(--mono); color: #9A5B00; background: #FFF4E0; border-radius: 5px; padding: 2px 6px; }
 .guide-sources li { font-size: .9rem; margin-bottom: 8px; word-break: break-word; }
 .guide sup.fn a { text-decoration: none; }
+.guide-table { width: 100%; max-width: 44em; border-collapse: collapse; margin: 8px 0 14px; font-size: .95rem; }
+.guide-table th, .guide-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+.guide-table th { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-mute); }
+.guide-table td:last-child, .guide-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.guide-table tr:last-child td { font-weight: 650; color: var(--ink); }
