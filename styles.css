@@ -442,3 +442,21 @@ sup.fn a { text-decoration: none; font-weight: 600; }
   .cookie p { font-size: .78rem; line-height: 1.4; margin-bottom: 10px; }
   .cookie-actions .btn { min-height: 40px; padding: 8px 12px; font-size: .9rem; }
 }
+
+/* ===== Ratgeber-Seiten (guide) ===== */
+.guide h1 { margin-bottom: 12px; }
+.guide-meta { font-size: .9rem; color: var(--ink-mute); margin: 0 0 28px; }
+.guide-lead { font-size: 1.12rem; line-height: 1.65; color: var(--ink); border-left: 3px solid var(--cta); padding: 4px 0 4px 18px; }
+.guide h3 { font-size: 1.1rem; margin: 0 0 6px; }
+.guide-steps { padding-left: 1.3em; }
+.guide-steps > li { margin: 0 0 22px; padding-left: 6px; }
+.guide-steps > li::marker { font: 600 1.05rem var(--serif); color: var(--accent); }
+.guide code { font: .88em var(--mono); background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 5px; padding: 1px 5px; overflow-wrap: anywhere; }
+.guide .code-wrap { margin: 8px 0 16px; }
+.guide ul li { margin-bottom: 6px; }
+.guide-cta { margin: 44px 0 8px; padding: 24px 24px 20px; background: var(--bg-alt); border: 1px solid var(--rule); border-radius: var(--radius); }
+.guide-cta h2 { margin-top: 0; }
+.guide-cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 16px; }
+.guide .flag { font: 600 .8em var(--mono); color: #9A5B00; background: #FFF4E0; border-radius: 5px; padding: 2px 6px; }
+.guide-sources li { font-size: .9rem; margin-bottom: 8px; word-break: break-word; }
+.guide sup.fn a { text-decoration: none; }
