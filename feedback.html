@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback – Literature Review Assistant</title>
+  <meta name="description" content="Tell me how the Literature Review Assistant prompt worked for you.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="styles.css?v=2026-12-04d">
+</head>
+<body>
+  <main class="legal">
+    <div class="wrap narrow">
+      <a class="back link-arrow" href="index.html">Back to the start page</a>
+      <h1>How did the prompt work for you?</h1>
+      <p>I read every message myself. Good or bad, both help me make the prompt better. Two short answers are enough.</p>
+
+      <!-- Versand über FormSubmit an dieselbe Adresse wie das Kontaktformular (bereits aktiviert). -->
+      <form class="lead-form contact-form" action="https://formsubmit.co/lachomx@icloud.com" method="post">
+        <input type="hidden" name="_subject" value="Feedback zum Prompt über litreviewcoach.com">
+        <input type="hidden" name="_next" value="https://litreviewcoach.com/danke-feedback.html">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <!-- Falle für Spam-Bots: Menschen sehen das Feld nicht -->
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label for="how">How did it go?</label>
+        <textarea id="how" name="how_did_it_go" rows="5" required></textarea>
+
+        <label for="stuck">Where did you get stuck? <span class="opt">(optional)</span></label>
+        <textarea id="stuck" name="where_stuck" rows="3"></textarea>
+
+        <label for="email">Your email <span class="opt">(optional, only if you want an answer)</span></label>
+        <input id="email" name="email" type="email" autocomplete="email">
+
+        <label class="consent publish">
+          <input type="checkbox" name="ok_to_publish" value="yes">
+          <span><b>OK to publish:</b> you may show my feedback on litreviewcoach.com with the name below. My email is never shown.</span>
+        </label>
+
+        <label for="shown-name">Name to show <span class="opt">(optional, e.g. first name and field of study)</span></label>
+        <input id="shown-name" name="name_to_show" type="text" autocomplete="given-name">
+
+        <label class="consent">
+          <input type="checkbox" name="consent" value="yes" required>
+          <span>I agree that my details are used to read and answer my feedback. More in the <a href="datenschutz.html">privacy policy</a>.</span>
+        </label>
+        <button class="btn" type="submit">Send feedback</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

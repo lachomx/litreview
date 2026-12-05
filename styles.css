@@ -465,3 +465,4 @@ sup.fn a { text-decoration: none; font-weight: 600; }
 .guide-table th { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-mute); }
 .guide-table td:last-child, .guide-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
 .guide-table tr:last-child td { font-weight: 650; color: var(--ink); }
+.consent.publish { margin-top: 10px; padding: 12px 14px; background: var(--bg-alt); border-radius: 8px; }
