@@ -3,7 +3,8 @@
 // ===== Hier eintragen =====
 const CONFIG = {
   listings: {
-    claude: "https://buy.stripe.com/3cIeVf79a9Mi5iaf4o0Jq00", // Stripe-Zahlungslink (Managed Payments, live), funktioniert auch in ChatGPT
+    claude: "https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01", // Prompt $6.99 (Stripe-Zahlungslink A, Managed Payments, live)
+    "claude-obsidian": "https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02", // Prompt + Obsidian-Paket $9.99 (Zahlungslink B)
   },
   metaPixelId: "2086922485279992", // Meta-Pixel (Events Manager)
   tiktokPixelId: "", // TODO: TikTok-Pixel-ID

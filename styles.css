@@ -247,6 +247,20 @@ sup.fn a { text-decoration: none; font-weight: 600; }
 .price-amount { font-family: var(--serif); font-size: 3rem; font-weight: 600; color: var(--ink); line-height: 1; }
 .price-note { color: var(--ink-mute); font-size: .9rem; }
 
+/* Two price tiers (prompt / prompt + Obsidian pack), 11.12.2026 */
+.tiers { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch; max-width: 920px; margin: 0 auto; }
+.tier { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--rule); border-radius: 20px; padding: 32px; box-shadow: var(--shadow); }
+.tier.featured { border: 2px solid var(--accent); box-shadow: 0 30px 60px -24px rgba(15,27,51,.35); }
+.tier-badge { position: absolute; top: -13px; left: 32px; background: var(--accent); color: #fff; font: 650 .75rem/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; padding: 7px 10px; border-radius: 999px; }
+.tier h3 { font-size: 1.35rem; margin-bottom: 6px; }
+.tier-sub { color: var(--ink-soft); margin: 0 0 18px; }
+.tier .price { justify-content: flex-start; margin-bottom: 20px; }
+.tier ul.ticks { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 10px; align-content: start; color: var(--ink-soft); flex: 1; }
+.tier ul.ticks li { padding-left: 26px; position: relative; }
+.tier ul.ticks li::before { content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.2 2.2 4.8-5' fill='none' stroke='%232456C7' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat; }
+.tier-note { text-align: center; max-width: 640px; margin: 28px auto 0; }
+@media (max-width: 760px) { .tiers { grid-template-columns: 1fr; } .tier { padding: 28px 22px; } }
+
 /* Für wen */
 .fit-yes, .fit-no { margin-top: 0 !important; }
 .ticks, .crosses { list-style: none; padding: 0; margin: 14px 0 0; }
