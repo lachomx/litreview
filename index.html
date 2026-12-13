@@ -18,7 +18,7 @@
   <meta name="theme-color" content="#0E1320">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B33'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='none' stroke='%23F2B35C' stroke-width='3'/%3E%3Cpath d='M19 19l6 6' stroke='%23F2B35C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preload" as="font" href="fonts/source-serif-4-latin-wght-normal.woff2" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="premium.css?v=2026-12-13p">
+  <link rel="stylesheet" href="premium.css?v=2026-12-13q">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -289,6 +289,45 @@ Start now with Phase 0.</pre>
       </div>
     </section>
 
+    <!-- 6b Obsidian pack -->
+    <section id="obsidian" aria-labelledby="obsidian-h">
+      <div class="wrap">
+        <div class="kopf">
+          <h2 id="obsidian-h" data-zeilen>What the Obsidian pack builds for you.</h2>
+          <p>Obsidian is a free notes app. Every note is a plain text file on your computer, and notes can link to each other. The second prompt takes the studies you sorted in Zotero and makes a small knowledge base out of them. You can read it like a wiki and ask it questions later.</p>
+        </div>
+        <figure class="graph">
+          <img src="img/obsidian-graph.webp" srcset="img/obsidian-graph-900.webp 900w, img/obsidian-graph.webp 1600w" sizes="(max-width: 1240px) 100vw, 1192px" width="1600" height="1001" loading="lazy" alt="Graph view of a knowledge base: six gold topic nodes, each surrounded by smaller study notes, with thin links between them">
+          <figcaption>Graph view of a knowledge base. Gold dots are topic pages, small dots are study notes. Illustration.</figcaption>
+        </figure>
+        <div class="obs-zeile">
+          <ul class="obs-punkte">
+            <li><h3>One note per study</h3><p>Design, sample, main result and limitations. Each note says what it is based on: the open full text, the abstract or your own reading notes. A link takes you back to the item in Zotero.</p></li>
+            <li><h3>Topic pages</h3><p>Each topic page lists the studies that support a point and the ones that contradict it. In the graph view the topics are the big dots, and you see which studies connect two topics.</p></li>
+            <li><h3>A prompt that only knows your sources</h3><p>At the end you get a prompt that answers only from your notes. If you ask about a study that isn't in there, it tells you.</p></li>
+          </ul>
+          <figure class="notiz">
+            <div class="notiz-leiste"><span>Studies</span><span>/</span><b>Serin2026.md</b></div>
+            <div class="notiz-innen">
+              <dl class="eigenschaften">
+                <dt>design</dt><dd>cross-sectional, pooled data of five studies</dd>
+                <dt>n</dt><dd>291</dd>
+                <dt>basis</dt><dd>open full text</dd>
+                <dt>licence</dt><dd>open (CC BY)</dd>
+                <dt>zotero_folder</dt><dd>01 Kernstudien</dd>
+                <dt>tags</dt><dd><span class="tag">topic/cingulate-cortisol</span> <span class="tag">design/cross-sectional</span></dd>
+              </dl>
+              <h4>Cingulate surface area predicts cortisol responses (Serin et al. 2026)</h4>
+              <p><b>Key finding:</b> Smaller cingulate surface area, especially left caudal ACC, was linked to larger cortisol increases under psychosocial stress, mainly in men. Out-of-sample prediction was modest (r = .124).</p>
+              <p class="limit"><b>Limitations</b> Cross-sectional, so no causal direction. A correction notice exists; its content was not checked.</p>
+            </div>
+            <figcaption>A real study note from my test run, shortened. Open access paper (CC BY).</figcaption>
+          </figure>
+        </div>
+        <p class="angebot-fuss">Paywalled PDFs never go into the AI. For those studies you write your own reading notes, and the pack shows you where.</p>
+      </div>
+    </section>
+
     <!-- 7 Offer -->
     <section id="offer" aria-labelledby="offer-h">
       <div class="wrap">
@@ -310,7 +349,7 @@ Start now with Phase 0.</pre>
           </div>
           <div class="stufe">
             <h3>Prompt + Obsidian pack</h3>
-            <p class="unter">Everything on the left, plus a second prompt that turns your Zotero sources into a knowledge base in Obsidian.</p>
+            <p class="unter">Everything on the left, plus a second prompt that turns your Zotero sources into a knowledge base in Obsidian. <a class="textlink" href="#obsidian">What it builds</a></p>
             <p class="preis">$9.99<small>one-time, plus tax where applicable</small></p>
             <ul>
               <li>One note per study with design, sample and main result, linked back to Zotero</li>
@@ -418,11 +457,11 @@ Start now with Phase 0.</pre>
     </div>
   </div>
 
-  <script src="script.js?v=2026-12-13p"></script>
+  <script src="script.js?v=2026-12-13q"></script>
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="vendor/SplitText.min.js" defer></script>
   <script src="vendor/lenis.min.js" defer></script>
-  <script src="motion.js?v=2026-12-13p" defer></script>
+  <script src="motion.js?v=2026-12-13q" defer></script>
 </body>
 </html>

@@ -223,7 +223,7 @@ if ("IntersectionObserver" in window) {
       gcEvent(`abschnitt-${en.target.id}`, "Abschnitt gesehen");
     });
   }, { rootMargin: "-45% 0px -45% 0px" });
-  ["review", "how", "free", "example", "offer", "faq", "final"].forEach((id) => {
+  ["review", "how", "free", "example", "obsidian", "offer", "faq", "final"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) so.observe(el);
   });
