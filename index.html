@@ -15,10 +15,10 @@
   <meta name="twitter:title" content="Literature Review Assistant – sources that actually exist">
   <meta name="twitter:description" content="From thesis topic to tested search strings and a finished reference list. $6.99, one-time purchase.">
   <meta name="twitter:image" content="https://litreviewcoach.com/og-image.png">
-  <meta name="theme-color" content="#0F1B33">
+  <meta name="theme-color" content="#0E1320">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1B33'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='none' stroke='%23F2B35C' stroke-width='3'/%3E%3Cpath d='M19 19l6 6' stroke='%23F2B35C' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="preload" as="image" href="img/hero.webp" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=2026-12-11a">
+  <link rel="preload" as="font" href="fonts/source-serif-4-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="premium.css?v=2026-12-13p">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,158 +63,205 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Literature Review Assistant, back to top">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><circle cx="14" cy="14" r="6.5"/><path d="M19 19l6 6"/></svg>
-        <span class="brand-long">Literature Review Assistant</span>
-        <span class="brand-short" aria-hidden="true">LitReview</span>
-      </a>
-      <nav class="nav" aria-label="Sections">
-        <a href="#how">How it works</a>
-        <a href="#example">Example</a>
-        <a href="#review">Review</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn btn-small" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get it – $6.99</a>
+  <header class="kopfzeile">
+    <div class="wrap nav">
+      <ul aria-label="Sections">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#example">Proof</a></li>
+        <li><a href="#offer">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="marke" href="#top" aria-label="Literature Review Assistant, back to top">LitReview</a>
+      <a class="btn btn-klein rechts" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get it – $6.99</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <picture class="hero-media">
-        <source srcset="img/hero.webp" type="image/webp">
-        <img src="img/hero.jpg" width="1536" height="1024" fetchpriority="high" alt="A student at a desk in the evening, calmly working through a tidy reference list on a laptop.">
-      </picture>
-      <div class="wrap hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow">For ChatGPT &amp; Claude · theses and literature reviews</p>
-          <h1>Your thesis deserves sources that actually&nbsp;exist.</h1>
-          <p class="lead">One prompt takes you from a vague topic to tested search strings, a tidy Zotero library and a reference list in APA&nbsp;7, in seven guided phases. Every source comes with a DOI, PMID or ISBN, or it gets flagged.</p>
-          <div class="cta-row">
-            <a class="btn btn-cta btn-lg" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt – $6.99</a>
-            <a class="btn btn-ghost-light btn-lg" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Prompt + Obsidian pack – $9.99</a>
-            <a class="btn btn-ghost-light btn-lg" href="#free" data-free="hero">Try Phase 0 free</a>
-          </div>
-          <ul class="assure">
-            <li>One-time payment</li>
-            <li>PDF in your inbox right away</li>
-            <li>Secure checkout via Stripe</li>
-          </ul>
-        </div>
 
-        <div class="proof-stack" aria-label="Every source is checked: DOI, PMID or flagged as unverified">
-          <div class="proof"><span class="proof-dot ok"></span><span class="proof-txt">Hackney et al. (2022). <i>PLOS ONE</i></span><span class="chip ok">DOI ✓</span></div>
-          <div class="proof"><span class="proof-dot ok"></span><span class="proof-txt">Qiu et al. (2017). <i>Front. Physiol.</i></span><span class="chip ok">PMID ✓</span></div>
-          <div class="proof"><span class="proof-dot warn"></span><span class="proof-txt">Source without identifier</span><span class="chip warn">UNVERIFIED</span></div>
+    <!-- 1 Hero: the reference list owns the screen -->
+    <section class="hero" id="top" aria-labelledby="hero-h" style="padding-bottom:0">
+      <div class="hero-kopf">
+        <img class="hero-bild" src="img/bibliothek.webp" srcset="img/bibliothek-900.webp 900w, img/bibliothek.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high">
+        <h1 id="hero-h">Your thesis deserves sources that actually exist.</h1>
+        <p class="lead">One prompt for ChatGPT and Claude takes you from a vague topic to tested search strings, a tidy Zotero library and a reference list in APA&nbsp;7, in seven guided phases.</p>
+        <div class="aktionen">
+          <a class="btn" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt – $6.99</a>
+          <a class="textlink" href="#free" data-free="hero">Try Phase 0 free</a>
+        </div>
+        <p class="kleingedruckt"><span>One-time payment</span><span>PDF in your inbox right away</span><span>Secure checkout via Stripe</span></p>
+      </div>
+
+      <div class="liste" role="figure" aria-label="Example reference list">
+        <div class="liste-innen">
+          <div class="liste-titel"><h2>References</h2><span>APA 7</span></div>
+          <div class="ref">
+            <p>Bender, C. M., Merriman, J. D., Gentry, A. L., et al. (2015). Patterns of change in cognitive function with anastrozole therapy. <i>Cancer, 121</i>(15), 2627–2636. <a href="https://doi.org/10.1002/cncr.29393" target="_blank" rel="noopener">https://doi.org/10.1002/cncr.29393</a></p>
+            <span class="status">DOI ✓</span>
+          </div>
+          <div class="ref">
+            <p>Ganz, P. A., Petersen, L., Castellon, S. A., et al. (2014). Cognitive function after the initiation of adjuvant endocrine therapy in early-stage breast cancer: An observational cohort study. <i>Journal of Clinical Oncology, 32</i>(31), 3559–3567. <a href="https://doi.org/10.1200/JCO.2014.56.1662" target="_blank" rel="noopener">https://doi.org/10.1200/JCO.2014.56.1662</a></p>
+            <span class="status">DOI ✓</span>
+          </div>
+          <div class="ref">
+            <p>Phillips, K.-A., Ribi, K., Sun, Z., et al. (2010). Cognitive function in postmenopausal women receiving adjuvant letrozole or tamoxifen for breast cancer in the BIG 1-98 randomized trial. <i>The Breast, 19</i>(5), 388–395. <a href="https://doi.org/10.1016/j.breast.2010.03.025" target="_blank" rel="noopener">https://doi.org/10.1016/j.breast.2010.03.025</a></p>
+            <span class="status">PMID ✓</span>
+          </div>
+          <div class="ref">
+            <p>Schilder, C. M., Seynaeve, C., Beex, L. V., et al. (2010). Effects of tamoxifen and exemestane on cognitive functioning of postmenopausal patients with breast cancer. <i>Journal of Clinical Oncology, 28</i>(8), 1294–1300. <a href="https://doi.org/10.1200/JCO.2008.21.3553" target="_blank" rel="noopener">https://doi.org/10.1200/JCO.2008.21.3553</a></p>
+            <span class="status">DOI ✓</span>
+          </div>
+          <div class="ref offen">
+            <p><span class="streich" aria-hidden="true"></span>A source a chatbot suggested, with no DOI, PMID or ISBN.</p>
+            <span class="status warn">UNVERIFIED</span>
+          </div>
+          <p class="liste-fuss">Every source comes with a DOI, PMID or ISBN, or it gets flagged.</p>
         </div>
       </div>
     </section>
 
-    <!-- VERTRAUENSLEISTE -->
-    <section class="trustbar" aria-label="Key facts">
-      <ul class="wrap trust-list">
-        <li><b>7</b><span>guided phases</span></li>
-        <li><b>ChatGPT + Claude</b><span>one prompt, tested in both</span></li>
-        <li><b>Zotero</b><span>set up step by step</span></li>
-        <li><b>APA 7</b><span>or any citation style</span></li>
-      </ul>
+    <!-- 2 Review -->
+    <section class="ton zitat" id="review" aria-label="Review">
+      <div class="wrap">
+        <blockquote>“A genuinely useful tool that turns a messy first research phase into a documented process.”</blockquote>
+        <p class="wer">Lukas, 23, M.Sc. Psychology</p>
+        <details>
+          <summary><span>Read the full review</span></summary>
+          <p>I ran this literature search prompt twice for my master's thesis in psychology, using Claude with full access to my computer. It's designed especially for beginners: if you have never worked with a reference manager like Zotero, it guides you through installation and setup step by step. Since I already had everything in place, those steps were simply skipped.</p>
+          <p>In one run it searched PubMed and Europe PMC, merged around 600 unique records, flagged duplicates, sorted everything into Zotero and even drafted the search description for my methods section.</p>
+          <p>What convinced me most: strict rules against fabricated references, a clear split between what the AI does and what I do, and a methodical approach to keywords and tested search strings.</p>
+          <p>Be prepared to invest time in screening, as the search casts a wide net, and licensed databases like PsycInfo still need to be searched by hand. Overall, a genuinely useful tool that turns a messy first research phase into a documented process.</p>
+          <p class="hinweis">Lukas is a friend of the author. He got free access to the prompt in exchange for honest feedback and was not paid for this review. Published unedited with his permission, November 2026.</p>
+        </details>
+      </div>
     </section>
 
-    <!-- REVIEW -->
-    <section class="section alt" id="review" aria-labelledby="review-h">
-      <div class="wrap narrow">
-        <header class="sec-head center reveal">
-          <p class="kicker">What a user says</p>
-          <h2 id="review-h" class="visually-hidden">Review</h2>
-        </header>
-        <figure class="review reveal">
-          <p class="review-pull">“A genuinely useful tool that turns a messy first research phase into a documented process.”</p>
-          <figcaption class="review-by"><span class="avatar" aria-hidden="true">L</span><span><b>Lukas, 23</b><br>M.Sc. Psychology<sup class="fn"><a href="#n1" id="r1">1</a></sup></span></figcaption>
-          <details class="review-more">
-            <summary>Read the full review</summary>
-            <blockquote class="review-text">
-              <p>I ran this literature search prompt twice for my master's thesis in psychology, using Claude with full access to my computer. It's designed especially for beginners: if you have never worked with a reference manager like Zotero, it guides you through installation and setup step by step. Since I already had everything in place, those steps were simply skipped.</p>
-              <p>In one run it searched PubMed and Europe PMC, merged around 600 unique records, flagged duplicates, sorted everything into Zotero and even drafted the search description for my methods section.</p>
-              <p>What convinced me most: strict rules against fabricated references, a clear split between what the AI does and what I do, and a methodical approach to keywords and tested search strings.</p>
-              <p>Be prepared to invest time in screening, as the search casts a wide net, and licensed databases like PsycInfo still need to be searched by hand. Overall, a genuinely useful tool that turns a messy first research phase into a documented process.</p>
-            </blockquote>
-          </details>
+    <!-- 3 Seven phases -->
+    <section id="how" aria-labelledby="how-h">
+      <div class="wrap">
+        <div class="kopf">
+          <h2 id="how-h" data-zeilen>Seven phases, one at a time.</h2>
+          <p>Paste the prompt, fill in your topic, field and level. The AI works through one phase per answer, ends with a checklist and waits until you are ready for the next one.</p>
+        </div>
+        <div class="phasen-buehne">
+          <div class="phasen-zeiger" aria-hidden="true">
+            <span class="nummer">0</span>
+            <p class="von">Phases 0–6</p>
+            <div class="fortschritt"><i></i></div>
+          </div>
+          <ol class="phasen">
+            <li><span class="klein" aria-hidden="true">0</span><h3>Sharpen the question</h3><p>A searchable research question (PICO or another fitting framework), a concept table with synonyms and thesaurus terms, include/exclude criteria.</p></li>
+            <li><span class="klein" aria-hidden="true">1</span><h3>Get access</h3><p>VPN, institutional login or library proxy, explained for your system. No university? Legal open-access routes instead.</p></li>
+            <li><span class="klein" aria-hidden="true">2</span><h3>Set up Zotero</h3><p>Install Zotero and the browser connector, with exact menu paths for metadata, PDF retrieval and your citation style.</p></li>
+            <li><span class="klein" aria-hidden="true">3</span><h3>Build the search</h3><p>Database recommendations for your field and a ready-to-paste search string for each one. With web search on, strings for open databases are tested with real hit counts.</p></li>
+            <li><span class="klein" aria-hidden="true">4</span><h3>Import and screen</h3><p>A collection and tag scheme for Zotero, then step-by-step import and screening against your criteria. After that, citation chaining: the AI checks which studies your key papers cite and which newer papers cite them. In my test this found five relevant studies the main search string had missed.</p></li>
+            <li><span class="klein" aria-hidden="true">5</span><h3>Cite in Word</h3><p>Zotero's Word plugin, your first citation and a reference list in APA 7 or any style you choose.</p></li>
+            <li><span class="klein" aria-hidden="true">6</span><h3>Wrap up</h3><p>A final checklist and a short summary of your search for the methods chapter.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Proof -->
+    <section class="ton" id="example" aria-labelledby="example-h">
+      <div class="wrap">
+        <div class="kopf">
+          <h2 id="example-h" data-zeilen>Real output from the prompt.</h2>
+          <p>Two excerpts, shortened but not edited. Nothing here was written for this page.</p>
+        </div>
+
+        <figure class="figur">
+          <figcaption><b>Figure 1.</b> Phase 0, concept table (excerpt). Topic: Does mindfulness training reduce exam anxiety in university students? Master's thesis, psychology.</figcaption>
+          <div class="tabelle">
+            <table>
+              <thead><tr><th>Concept</th><th>Free-text synonyms</th><th>MeSH (PubMed)</th><th>ERIC descriptor</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td>Mindfulness (I)</td>
+                  <td>mindfulness, mindful*, MBSR, MBCT, "mindfulness-based stress reduction", meditation, "body scan" […]</td>
+                  <td>Mindfulness <span class="id">D064866</span> <span class="ok">checked</span><br>Mindfulness-Based Stress Reduction <span class="id">D000099024</span> <span class="ok">checked</span><br>Meditation <span class="id">D019122</span> <span class="ok">checked</span></td>
+                  <td>"Mindfulness" is not a descriptor: ERIC says to use Metacognition instead <span class="ok">checked</span></td>
+                </tr>
+                <tr>
+                  <td>Exam anxiety (O)</td>
+                  <td>"test anxiety", "exam anxiety", "examination stress", "test-taking anxiety", "evaluation anxiety" […]</td>
+                  <td>Test Anxiety <span class="id">D000083563</span> <span class="ok">checked</span><br>broader: Performance Anxiety <span class="id">D060805</span> <span class="ok">checked</span></td>
+                  <td>Test Anxiety <span class="ok">checked</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="anmerkung"><b>Vocabulary pitfall from the same answer:</b> "Test Anxiety" in MeSH only exists since 2021. Before that, NLM indexed these papers under the general term "Anxiety" (1963–2020). Papers from 2016–2020 therefore won't carry the Test Anxiety heading. Free-text terms ([tiab]) are essential.</p>
         </figure>
-        <ol class="notes">
-          <li id="n1" value="1">Lukas is a friend of the author. He got free access to the prompt in exchange for honest feedback and was not paid for this review. Published unedited with his permission, November 2026. <a href="#r1" aria-label="Back to text">↩</a></li>
-        </ol>
-      </div>
-    </section>
 
-    <!-- PROBLEM -->
-    <section class="section" aria-labelledby="problem-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">The problem</p>
-          <h2 id="problem-h">The literature search is where theses stall.</h2>
-        </header>
-        <div class="cards three">
-          <article class="card reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 4v4M11 4v4"/></svg>
-            <h3>Forty tabs, no plan</h3>
-            <p>You search a bit everywhere, find something, lose it again, and can't say later how you found what you found.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12l6 6M15 12l-6 6"/></svg>
-            <h3>References that don't exist</h3>
-            <p>Chatbots can produce citations that look real but lead nowhere. One fake source in your reference list is one too many.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/><path d="M8.5 8.2a2 2 0 1 1 2.4 2c-.6.2-.9.6-.9 1.2"/><path d="M10 13.6v.1"/></svg>
-            <h3>Which database, which words?</h3>
-            <p>PubMed, Scopus, PsycINFO, Google Scholar: each has its own syntax. Synonyms, MeSH terms and Boolean operators are easy to get wrong.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- HOW IT WORKS -->
-    <section class="section alt" id="how" aria-labelledby="how-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">How it works</p>
-          <h2 id="how-h">Seven phases, one at a time.</h2>
-          <p class="sec-intro">Paste the prompt, fill in your topic, field and level. The AI works through one phase per answer, ends with a checklist and waits until you are ready for the next one.</p>
-        </header>
-        <ol class="timeline">
-          <li class="reveal"><span class="t-num">0</span><div><h3>Sharpen the question</h3><p>A searchable research question (PICO or another fitting framework), a concept table with synonyms and thesaurus terms, include/exclude criteria.</p></div></li>
-          <li class="reveal"><span class="t-num">1</span><div><h3>Get access</h3><p>VPN, institutional login or library proxy, explained for your system. No university? Legal open-access routes instead.</p></div></li>
-          <li class="reveal"><span class="t-num">2</span><div><h3>Set up Zotero</h3><p>Install Zotero and the browser connector, with exact menu paths for metadata, PDF retrieval and your citation style.</p></div></li>
-          <li class="reveal"><span class="t-num">3</span><div><h3>Build the search</h3><p>Database recommendations for your field and a ready-to-paste search string for each one. With web search on, strings for open databases are tested with real hit counts.</p></div></li>
-          <li class="reveal"><span class="t-num">4</span><div><h3>Import and screen</h3><p>A collection and tag scheme for Zotero, then step-by-step import and screening against your criteria. After that, citation chaining: the AI checks which studies your key papers cite and which newer papers cite them. In my test this found five relevant studies the main search string had missed.</p></div></li>
-          <li class="reveal"><span class="t-num">5</span><div><h3>Cite in Word</h3><p>Zotero's Word plugin, your first citation and a reference list in APA&nbsp;7 or any style you choose.</p></div></li>
-          <li class="reveal"><span class="t-num">6</span><div><h3>Wrap up</h3><p>A final checklist and a short summary of your search for the methods chapter.</p></div></li>
-        </ol>
-        <div class="inline-cta reveal">
-          <a class="btn btn-cta" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Start phase 0 today – $6.99</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXAMPLE -->
-    <!-- GRATIS PHASE 0 -->
-    <section class="section" id="free" aria-labelledby="free-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">Free</p>
-          <h2 id="free-h">Try Phase 0 free.</h2>
-          <p class="sec-intro">Copy this short prompt into ChatGPT or Claude and fill in the brackets. You get a searchable research question, a concept table with synonyms and thesaurus terms, and include/exclude criteria. No email, no sign-up.</p>
-        </header>
-        <div class="code-wrap reveal">
-          <div class="code-bar"><span>Phase 0 – Sharpen the question (free)</span><button class="copy" type="button" data-copy="#phase0">Copy</button></div>
-          <div class="open-row">
-            <span>Open it directly in:</span>
-            <a class="open-ai" data-open-ai="chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener"><i class="dot dot-gpt" aria-hidden="true"></i>ChatGPT</a>
-            <a class="open-ai" data-open-ai="claude" href="https://claude.ai/new" target="_blank" rel="noopener"><i class="dot dot-claude" aria-hidden="true"></i>Claude</a>
+        <figure class="figur suche-buehne">
+          <figcaption><b>Figure 2.</b> Phase 3, PubMed search string, tested on 30 Oct 2026. Topic: HIIT and cardiorespiratory fitness in type 2 diabetes, sport science.</figcaption>
+          <div class="suche">
+            <div class="code">
+              <div class="leiste"><span>String 1 – PubMed (main, tested)</span><button class="copy" type="button" data-copy="#pubmed">Copy</button></div>
+<pre id="pubmed"><span class="block">("Diabetes Mellitus, Type 2"<span class="tag">[mh]</span> <span class="op">OR</span> "type 2 diabet*"<span class="tag">[tiab]</span> <span class="op">OR</span> "type II diabet*"<span class="tag">[tiab]</span> <span class="op">OR</span> T2DM<span class="tag">[tiab]</span> <span class="op">OR</span> T2D<span class="tag">[tiab]</span> <span class="op">OR</span> NIDDM<span class="tag">[tiab]</span> <span class="op">OR</span> "non-insulin-dependent diabet*"<span class="tag">[tiab]</span> <span class="op">OR</span> "noninsulin dependent diabet*"<span class="tag">[tiab]</span> <span class="op">OR</span> "adult-onset diabet*"<span class="tag">[tiab]</span>)
+</span><span class="block"><span class="op">AND</span>
+</span><span class="block">("High-Intensity Interval Training"<span class="tag">[mh]</span> <span class="op">OR</span> "high-intensity interval*"<span class="tag">[tiab]</span> <span class="op">OR</span> "high intensity interval*"<span class="tag">[tiab]</span> <span class="op">OR</span> HIIT<span class="tag">[tiab]</span> <span class="op">OR</span> "interval training"<span class="tag">[tiab]</span> <span class="op">OR</span> "interval exercise*"<span class="tag">[tiab]</span> <span class="op">OR</span> "intermittent exercise*"<span class="tag">[tiab]</span> <span class="op">OR</span> "high-intensity intermittent*"<span class="tag">[tiab]</span> <span class="op">OR</span> "sprint interval*"<span class="tag">[tiab]</span> <span class="op">OR</span> "aerobic interval*"<span class="tag">[tiab]</span> <span class="op">OR</span> REHIT<span class="tag">[tiab]</span>)
+</span><span class="block"><span class="op">NOT</span> (animals<span class="tag">[mh]</span> <span class="op">NOT</span> humans<span class="tag">[mh]</span>)
+</span><span class="block"><span class="op">NOT</span> (mice<span class="tag">[ti]</span> <span class="op">OR</span> mouse<span class="tag">[ti]</span> <span class="op">OR</span> rat<span class="tag">[ti]</span> <span class="op">OR</span> rats<span class="tag">[ti]</span> <span class="op">OR</span> murine<span class="tag">[ti]</span>)
+</span><span class="block"><span class="op">AND</span> 2015:3000<span class="tag">[dp]</span>
+</span><span class="block"><span class="op">AND</span> (english<span class="tag">[la]</span> <span class="op">OR</span> german<span class="tag">[la]</span>)</span></pre>
+            </div>
+            <div class="zaehler">
+              <div class="zahl">355</div>
+              <p class="zahl-text">PubMed hits</p>
+              <dl>
+                <dt>Known-item test</dt><dd>RCT and meta-analysis found</dd>
+                <dt>Noise removed</dt><dd>"HIT", "SIT", animal studies</dd>
+              </dl>
+            </div>
           </div>
-          <pre class="code code-prompt" id="phase0"># ROLE
+          <p class="anmerkung">The first version used an RCT filter and missed a relevant trial whose abstract says neither "random*" nor "trial". The AI noticed it in the known-item test, removed the filter and said why. Generated with Claude, web search on, 30 Oct 2026, with the version of the prompt you get here.</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 Comparison -->
+    <section aria-labelledby="cmp-h">
+      <div class="wrap">
+        <div class="kopf">
+          <h2 id="cmp-h" data-zeilen>One-line prompt vs. this prompt.</h2>
+          <p>We asked ChatGPT: "Find sources for my bachelor's thesis on productivity effects of remote and hybrid work." The sources it gave were real. What was missing is the part your methods chapter needs.</p>
+        </div>
+        <div class="tabelle vergleich">
+          <table>
+            <thead><tr><th></th><th>One-line prompt</th><th>Literature Review Assistant</th></tr></thead>
+            <tbody>
+              <tr><td>Result</td><td>A list of sources to start with</td><td>A documented search you can repeat and report</td></tr>
+              <tr><td>Research question</td><td>Taken as typed</td><td>Sharpened with PICO or a fitting framework</td></tr>
+              <tr><td>Thesaurus terms</td><td>None</td><td>MeSH, ERIC, APA Thesaurus, marked "checked" or "(verify)"</td></tr>
+              <tr><td>Search strings</td><td>None</td><td>One per database, in its own syntax</td></tr>
+              <tr><td>Testing</td><td>None</td><td>Hit counts and a known-item test in open databases</td></tr>
+              <tr><td>Source rule</td><td>Not stated</td><td>DOI, PMID, ISBN or URL, or flagged "UNVERIFIED"</td></tr>
+              <tr><td>Next steps</td><td>Up to you</td><td>Zotero setup, screening, citing in Word</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="quelle">ChatGPT, shared chat, retrieved 30 Oct 2026. Model not shown in the shared link.</p>
+      </div>
+    </section>
+
+    <!-- 6 Free phase 0 -->
+    <section class="ton" id="free" aria-labelledby="free-h">
+      <div class="wrap frei">
+        <div>
+          <div class="kopf" style="margin-bottom:var(--s5)">
+            <h2 id="free-h" data-zeilen>Try Phase 0 free.</h2>
+            <p>Copy this short prompt into ChatGPT or Claude and fill in the brackets. You get a searchable research question, a concept table with synonyms and thesaurus terms, and include/exclude criteria. No email, no sign-up.</p>
+          </div>
+          <p>Open it directly in:</p>
+          <div class="ki-links">
+            <a class="textlink" data-open-ai="chatgpt" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+            <a class="textlink" data-open-ai="claude" href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>
+          </div>
+        </div>
+        <div class="code">
+          <div class="leiste"><span>Phase 0 – Sharpen the question (free)</span><button class="copy" type="button" data-copy="#phase0">Copy</button></div>
+<pre id="phase0"># ROLE
 You are an expert academic librarian and research-methods coach. Do only Phase 0 of a literature search: turn my topic into a precise, searchable research question.
 
 # INPUTS
@@ -239,155 +286,47 @@ You are an expert academic librarian and research-methods coach. Do only Phase 0
 
 Start now with Phase 0.</pre>
         </div>
-        <div class="inline-cta reveal">
-          <p class="free-next">Happy with your question? The full prompt continues with access, Zotero, tested search strings and your reference list.</p>
-          <a class="btn btn-cta" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get all seven phases – $6.99</a>
+      </div>
+    </section>
+
+    <!-- 7 Offer -->
+    <section id="offer" aria-labelledby="offer-h">
+      <div class="wrap">
+        <div class="kopf mitte">
+          <h2 id="offer-h" data-zeilen>Two ways to buy. Both are one-time.</h2>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="example" aria-labelledby="example-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">Proof</p>
-          <h2 id="example-h">Real output from the prompt.</h2>
-          <p class="sec-intro">Two excerpts, shortened but not edited. Nothing here was written for this page.<sup class="fn"><a href="#n2" id="r2">2</a></sup></p>
-        </header>
-
-        <figure class="figure reveal">
-          <figcaption class="fig-cap"><b>Figure 1.</b> Phase&nbsp;0, concept table (excerpt). Topic: <i>Does mindfulness training reduce exam anxiety in university students?</i> Master's thesis, psychology.</figcaption>
-          <div class="table-scroll" tabindex="0" role="region" aria-label="Concept table, scrollable">
-            <table class="booktabs concept">
-              <thead>
-                <tr><th scope="col">Concept</th><th scope="col">Free-text synonyms</th><th scope="col">MeSH (PubMed)</th><th scope="col">ERIC descriptor</th></tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Mindfulness (I)</th>
-                  <td>mindfulness, mindful*, MBSR, MBCT, "mindfulness-based stress reduction", meditation, "body scan" […]</td>
-                  <td><b>Mindfulness</b> D064866 <span class="chip ok">checked</span><br><b>Mindfulness-Based Stress Reduction</b> D000099024 <span class="chip ok">checked</span><br><b>Meditation</b> D019122 <span class="chip ok">checked</span></td>
-                  <td>"Mindfulness" is <b>not a descriptor</b>: ERIC says to use <b>Metacognition</b> instead <span class="chip ok">checked</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">Exam anxiety (O)</th>
-                  <td>"test anxiety", "exam anxiety", "examination stress", "test-taking anxiety", "evaluation anxiety" […]</td>
-                  <td><b>Test Anxiety</b> D000083563 <span class="chip ok">checked</span><br>broader: <b>Performance Anxiety</b> D060805 <span class="chip ok">checked</span></td>
-                  <td><b>Test Anxiety</b> <span class="chip ok">checked</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <blockquote class="pitfall">
-            <p class="pitfall-label">Vocabulary pitfall from the same answer</p>
-            <p>"Test Anxiety" in MeSH only exists since 2021. Before that, NLM indexed these papers under the general term "Anxiety" (1963–2020). Papers from 2016–2020 therefore won't carry the Test Anxiety heading. Free-text terms ([tiab]) are essential.</p>
-          </blockquote>
-        </figure>
-
-        <figure class="figure reveal">
-          <figcaption class="fig-cap"><b>Figure 2.</b> Phase&nbsp;3, PubMed search string, tested on 30&nbsp;Oct 2026. Topic: HIIT and cardiorespiratory fitness in type&nbsp;2 diabetes, sport science.</figcaption>
-          <div class="code-wrap">
-            <div class="code-bar"><span>String 1 – PubMed (main, tested)</span><button class="copy" type="button" data-copy="#pubmed">Copy</button></div>
-            <pre class="code" id="pubmed" data-hl>("Diabetes Mellitus, Type 2"[mh] OR "type 2 diabet*"[tiab] OR "type II diabet*"[tiab] OR T2DM[tiab] OR T2D[tiab] OR NIDDM[tiab] OR "non-insulin-dependent diabet*"[tiab] OR "noninsulin dependent diabet*"[tiab] OR "adult-onset diabet*"[tiab])
-AND
-("High-Intensity Interval Training"[mh] OR "high-intensity interval*"[tiab] OR "high intensity interval*"[tiab] OR HIIT[tiab] OR "interval training"[tiab] OR "interval exercise*"[tiab] OR "intermittent exercise*"[tiab] OR "high-intensity intermittent*"[tiab] OR "sprint interval*"[tiab] OR "aerobic interval*"[tiab] OR REHIT[tiab])
-NOT (animals[mh] NOT humans[mh])
-NOT (mice[ti] OR mouse[ti] OR rat[ti] OR rats[ti] OR murine[ti])
-AND 2015:3000[dp]
-AND (english[la] OR german[la])</pre>
-          </div>
-          <dl class="stats">
-            <div><dt>PubMed hits</dt><dd>355</dd></div>
-            <div><dt>Known-item test</dt><dd>RCT and meta-analysis found</dd></div>
-            <div><dt>Noise removed</dt><dd>"HIT", "SIT", animal studies</dd></div>
-          </dl>
-          <p class="fig-note">The first version used an RCT filter and missed a relevant trial whose abstract says neither "random*" nor "trial". The AI noticed it in the known-item test, removed the filter and said why.</p>
-        </figure>
-
-        <ol class="notes">
-          <li id="n2" value="2">Generated with Claude, web search on, 30&nbsp;Oct 2026, with the version of the prompt you get here. <a href="#r2" aria-label="Back to text">↩</a></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- COMPARISON -->
-    <section class="section alt" aria-labelledby="cmp-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">Why not just ask ChatGPT?</p>
-          <h2 id="cmp-h">One-line prompt vs. this prompt.</h2>
-          <p class="sec-intro">We asked ChatGPT: <i>"Find sources for my bachelor's thesis on productivity effects of remote and hybrid work."</i> The sources it gave were real. What was missing is the part your methods chapter needs.<sup class="fn"><a href="#n3" id="r3">3</a></sup></p>
-        </header>
-        <div class="table-scroll reveal" tabindex="0" role="region" aria-label="Comparison table, scrollable">
-          <table class="booktabs compare">
-            <thead>
-              <tr><th scope="col"></th><th scope="col">One-line prompt</th><th scope="col">Literature Review Assistant</th></tr>
-            </thead>
-            <tbody>
-              <tr><th scope="row">Result</th><td>A list of sources to start with</td><td>A documented search you can repeat and report</td></tr>
-              <tr><th scope="row">Research question</th><td>Taken as typed</td><td>Sharpened with PICO or a fitting framework</td></tr>
-              <tr><th scope="row">Thesaurus terms</th><td>None</td><td>MeSH, ERIC, APA Thesaurus, marked "checked" or "(verify)"</td></tr>
-              <tr><th scope="row">Search strings</th><td>None</td><td>One per database, in its own syntax</td></tr>
-              <tr><th scope="row">Testing</th><td>None</td><td>Hit counts and a known-item test in open databases</td></tr>
-              <tr><th scope="row">Source rule</th><td>Not stated</td><td>DOI, PMID, ISBN or URL, or flagged "UNVERIFIED"</td></tr>
-              <tr><th scope="row">Next steps</th><td>Up to you</td><td>Zotero setup, screening, citing in Word</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <ol class="notes">
-          <li id="n3" value="3">ChatGPT, shared chat, retrieved 30&nbsp;Oct 2026. Model not shown in the shared link. <a href="#r3" aria-label="Back to text">↩</a></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- OFFER -->
-    <section class="section" id="offer" aria-labelledby="offer-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">What you get</p>
-          <h2 id="offer-h">Two ways to buy. Both are one-time.</h2>
-        </header>
-        <div class="tiers reveal">
-          <article class="tier">
+        <div class="angebot">
+          <div class="stufe">
             <h3>The prompt</h3>
-            <p class="tier-sub">From a vague topic to a documented reference list.</p>
-            <p class="price"><span class="price-amount">$6.99</span><span class="price-note">one-time · plus tax where applicable</span></p>
-            <ul class="ticks">
+            <p class="unter">From a vague topic to a documented reference list.</p>
+            <p class="preis">$6.99<small>one-time, plus tax where applicable</small></p>
+            <ul>
               <li>The full 7-phase prompt as a PDF, for ChatGPT or Claude</li>
               <li>Every source needs a DOI, PMID or ISBN, or it gets flagged</li>
               <li>Tested search strings and a search log for your methods section</li>
               <li>Works with or without web search</li>
             </ul>
-            <a class="btn btn-ghost btn-lg btn-block" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt</a>
-          </article>
-          <article class="tier featured">
-            <span class="tier-badge">New</span>
+            <a class="btn btn-umriss" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt</a>
+          </div>
+          <div class="stufe">
             <h3>Prompt + Obsidian pack</h3>
-            <p class="tier-sub">Everything on the left. Plus a second prompt that turns your Zotero sources into a knowledge base in Obsidian.</p>
-            <p class="price"><span class="price-amount">$9.99</span><span class="price-note">one-time · plus tax where applicable</span></p>
-            <ul class="ticks">
+            <p class="unter">Everything on the left, plus a second prompt that turns your Zotero sources into a knowledge base in Obsidian.</p>
+            <p class="preis">$9.99<small>one-time, plus tax where applicable</small></p>
+            <ul>
               <li>One note per study with design, sample and main result, linked back to Zotero</li>
               <li>Topic pages and an index that connect the notes</li>
               <li>Your Zotero folders show up as tags</li>
               <li>At the end you get a prompt that answers only from your notes. If a study isn't in there, it says so.</li>
             </ul>
-            <a class="btn btn-cta btn-lg btn-block" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both</a>
-          </article>
+            <a class="btn" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both</a>
+          </div>
         </div>
-        <p class="tier-note fine">Obsidian is free. Paywalled PDFs never go into the AI: for those studies you add your own reading notes, and the pack shows you where. PDFs by email right after payment. Secure checkout via Stripe. Problem? <a href="kontakt.html">Write to me</a>.</p>
-      </div>
-    </section>
+        <p class="angebot-fuss">Obsidian is free. Paywalled PDFs never go into the AI: for those studies you add your own reading notes, and the pack shows you where. PDFs by email right after payment. Secure checkout via Stripe. Problem? <a href="kontakt.html">Write to me</a>.</p>
 
-    <!-- FOR WHOM -->
-    <section class="section alt" aria-labelledby="fit-h">
-      <div class="wrap">
-        <header class="sec-head center reveal">
-          <p class="kicker">Is it for you?</p>
-          <h2 id="fit-h">Made for students who want to do it properly.</h2>
-        </header>
-        <div class="cards two">
-          <div class="card reveal">
-            <h3 class="fit-yes">Made for</h3>
-            <ul class="ticks">
+        <div class="passt">
+          <div>
+            <h3>Made for</h3>
+            <ul>
               <li>Bachelor's and master's theses, seminar papers, PhD chapters</li>
               <li>Systematic and scoping reviews that need a documented search</li>
               <li>Any field: psychology, health, sport, education, business and more</li>
@@ -395,9 +334,9 @@ AND (english[la] OR german[la])</pre>
               <li>Answers in your language, references in your citation style</li>
             </ul>
           </div>
-          <div class="card reveal">
-            <h3 class="fit-no">Not made for</h3>
-            <ul class="crosses">
+          <div>
+            <h3>Not made for</h3>
+            <ul>
               <li>Writing your thesis for you: reading and judging stay with you</li>
               <li>Getting around paywalls: only legal routes, no shadow libraries</li>
               <li>Searching licensed databases for you: you run those searches yourself</li>
@@ -407,73 +346,53 @@ AND (english[la] OR german[la])</pre>
       </div>
     </section>
 
-    <!-- Gründer -->
-    <section class="section" id="founder" aria-labelledby="founder-h">
-      <div class="wrap narrow">
-        <header class="sec-head reveal">
-          <p class="kicker">Who made this</p>
-          <h2 id="founder-h">I built this for my own thesis first.</h2>
-        </header>
-        <div class="card reveal">
-          <picture>
-            <source srcset="img/aron.webp" type="image/webp">
-            <img src="img/aron.jpg" width="120" height="120" loading="lazy" alt="Aron, founder of Literature Review Coach, at his desk" style="float:right;width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0 0 12px 16px">
-          </picture>
+    <!-- 8 Founder -->
+    <section class="ton" id="founder" aria-labelledby="founder-h">
+      <div class="wrap gruender">
+        <img src="img/aron.webp" width="560" height="700" loading="lazy" alt="Aron, founder of Literature Review Coach">
+        <div>
+          <h2 id="founder-h" data-zeilen>I built this for my own thesis first.</h2>
           <p>I'm Aron, a master's student in clinical psychology. The literature search for my master's thesis took most of my semester break. Weeks, not days.</p>
-          <p style="margin-top:14px">So I worked out a better process and automated as much of it as I could. That became this prompt. With it, the same search now takes me a few hours.</p>
-          <p style="margin-top:14px">I want to give that time back to other students, so they can start writing sooner. I'm not an agency, and I'm not affiliated with OpenAI, Anthropic or Zotero. If something doesn't work for you, <a href="kontakt.html">write to me</a>.</p>
-          <p style="margin-top:14px;clear:both"><strong>Aron</strong>, founder of Literature Review Coach</p>
+          <p>So I worked out a better process and automated as much of it as I could. That became this prompt. With it, the same search now takes me a few hours.</p>
+          <p>I want to give that time back to other students, so they can start writing sooner. I'm not an agency, and I'm not affiliated with OpenAI, Anthropic or Zotero. If something doesn't work for you, <a href="kontakt.html">write to me</a>.</p>
+          <p><span class="name">Aron</span>, founder of Literature Review Coach</p>
         </div>
       </div>
     </section>
 
-    <!-- Lead-Magnet vorerst ausgeblendet, bis ein Newsletter-Anbieter angebunden ist (Formular siehe Git-Historie, Commit 9923405). -->
-
-    <!-- FAQ -->
-    <section class="section" id="faq" aria-labelledby="faq-h">
-      <div class="wrap narrow">
-        <header class="sec-head center reveal">
-          <p class="kicker">FAQ</p>
-          <h2 id="faq-h">Questions before you buy.</h2>
-        </header>
-        <div class="faq reveal">
-          <details><summary>Is this allowed at my university?</summary><p>That depends on your institution's rules on AI use. The prompt reminds you to check them and to disclose AI use where required. It never queries licensed databases for you and never downloads paywalled PDFs.</p></details>
-          <details><summary>Does it work without university access?</summary><p>Yes. Enter "none" as your university and the prompt switches to open databases and legal routes such as open access, public libraries and interlibrary loan.</p></details>
-          <details><summary>Which citation styles are supported?</summary><p>APA 7th Edition by default. You can set any other style, for example Harvard, Chicago, MLA or IEEE, and Zotero formats your reference list in it.</p></details>
-          <details><summary>Does it work in ChatGPT and Claude?</summary><p>Yes. It is one prompt, tested in both Claude and ChatGPT. It follows the same 7 phases and rules in both. In ChatGPT the answers per phase come out a little shorter. Turn on web search so the AI can check thesaurus terms and test search strings. Citation chaining runs fully automatic only in a desktop app that can work on your computer, like the Claude desktop app. In a browser chat you paste the reference lists of your key papers, and the AI does the counting and sorting.</p></details>
-          <details><summary>Do I need Zotero experience?</summary><p>No. Phase&nbsp;2 walks you through installing and setting up Zotero with exact menu paths.</p></details>
-          <details><summary>Does the AI download paywalled PDFs for me?</summary><p>No. You search licensed databases yourself. The prompt never suggests shadow libraries and points you to legal ways in: open-access versions, interlibrary loan or emailing the author.</p></details>
-          <details><summary>Will it write my thesis?</summary><p>No. It plans and documents your literature search. Reading, judging and writing stay with you.</p></details>
-          <details><summary>How do I get the prompt after paying?</summary><p>Right after checkout you see a download link, and the PDF arrives by email to the address you entered at checkout.</p></details>
-          <details><summary>Can I get a refund?</summary><p>Checkout and payment run through Stripe, our reseller and merchant of record, so their terms apply. If something doesn't work for you, <a href="kontakt.html">write to me</a> and we'll sort it out.</p></details>
-        </div>
+    <!-- 9 FAQ -->
+    <section id="faq" aria-labelledby="faq-h">
+      <div class="wrap schmal faq">
+        <div class="kopf"><h2 id="faq-h" data-zeilen>Questions before you buy.</h2></div>
+        <details><summary>Is this allowed at my university?</summary><p>That depends on your institution's rules on AI use. The prompt reminds you to check them and to disclose AI use where required. It never queries licensed databases for you and never downloads paywalled PDFs.</p></details>
+        <details><summary>Does it work without university access?</summary><p>Yes. Enter "none" as your university and the prompt switches to open databases and legal routes such as open access, public libraries and interlibrary loan.</p></details>
+        <details><summary>Which citation styles are supported?</summary><p>APA 7th Edition by default. You can set any other style, for example Harvard, Chicago, MLA or IEEE, and Zotero formats your reference list in it.</p></details>
+        <details><summary>Does it work in ChatGPT and Claude?</summary><p>Yes. It is one prompt, tested in both Claude and ChatGPT. It follows the same 7 phases and rules in both. In ChatGPT the answers per phase come out a little shorter. Turn on web search so the AI can check thesaurus terms and test search strings. Citation chaining runs fully automatic only in a desktop app that can work on your computer, like the Claude desktop app. In a browser chat you paste the reference lists of your key papers, and the AI does the counting and sorting.</p></details>
+        <details><summary>Do I need Zotero experience?</summary><p>No. Phase 2 walks you through installing and setting up Zotero with exact menu paths.</p></details>
+        <details><summary>Does the AI download paywalled PDFs for me?</summary><p>No. You search licensed databases yourself. The prompt never suggests shadow libraries and points you to legal ways in: open-access versions, interlibrary loan or emailing the author.</p></details>
+        <details><summary>Will it write my thesis?</summary><p>No. It plans and documents your literature search. Reading, judging and writing stay with you.</p></details>
+        <details><summary>How do I get the prompt after paying?</summary><p>Right after checkout you see a download link, and the PDF arrives by email to the address you entered at checkout.</p></details>
+        <details><summary>Can I get a refund?</summary><p>Checkout and payment run through Stripe, our reseller and merchant of record, so their terms apply. If something doesn't work for you, <a href="kontakt.html">write to me</a> and we'll sort it out.</p></details>
       </div>
     </section>
 
-    <!-- FINAL CTA -->
-    <section class="final" id="final">
-      <picture class="final-media">
-        <source srcset="img/abschluss.webp" type="image/webp">
-        <img src="img/abschluss.jpg" width="1536" height="1024" loading="lazy" alt="">
-      </picture>
-      <div class="wrap narrow final-inner reveal">
-        <h2>Start your search with a plan tonight.</h2>
+    <section class="schluss" id="final" aria-labelledby="final-h">
+      <div class="wrap">
+        <h2 id="final-h" data-zeilen>Start your search with a plan tonight.</h2>
         <p>Seven phases, tested strings, sources you can check.</p>
-        <a class="btn btn-cta btn-lg" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt – $6.99</a>
-        <p class="fine light">One-time payment · secure checkout via Stripe · PDF by email</p>
+        <div class="aktionen"><a class="btn" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt – $6.99</a></div>
+        <p class="kleingedruckt"><span>One-time payment</span><span>Secure checkout via Stripe</span><span>PDF by email</span></p>
       </div>
     </section>
   </main>
 
-  <!-- Kaufbalken mobil: erscheint nach dem Hero, verschwindet im Abschluss-CTA -->
-  <div class="buybar" id="buybar" aria-hidden="true">
-    <div class="buybar-txt"><b>Literature Review Assistant</b><span>$6.99 · one-time</span></div>
-    <a class="btn btn-cta" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener" tabindex="-1">Get it</a>
-  </div>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© <span data-year>2026</span> Literature Review Assistant</p>
+  <footer>
+    <div class="wrap reihe">
+      <div>
+        <p>© <span data-year>2026</span> Literature Review Assistant</p>
+        <p>Not affiliated with OpenAI, Anthropic or Zotero.</p>
+      </div>
       <nav aria-label="Legal">
         <a href="check-chatgpt-references.html">Guide: check ChatGPT references</a>
         <a href="pubmed-search-string.html">Guide: PubMed search string</a>
@@ -481,26 +400,29 @@ AND (english[la] OR german[la])</pre>
         <a href="kontakt.html">Contact</a>
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
-        <a class="yt-link" href="https://www.youtube.com/@litreview_coach" rel="noopener"><svg class="yt-icon" viewBox="0 0 28 20" width="22" height="16" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l7.5-4.5z" fill="#fff"/></svg>YouTube</a>
+        <a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a>
         <a href="youtube-privacy.html">YouTube Uploader Privacy</a>
         <a href="youtube-terms.html">Terms</a>
         <button class="linklike" type="button" data-cookie-settings hidden>Cookie settings</button>
       </nav>
-      <p class="fine">Not affiliated with OpenAI, Anthropic or Zotero.</p>
     </div>
   </footer>
 
-
-  <!-- Cookie-Banner: erscheint nur, wenn in script.js eine Pixel-ID eingetragen ist -->
+  <!-- Cookie banner: shown only when a pixel ID is set in script.js -->
   <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-labelledby="cookie-h" hidden>
     <h2 id="cookie-h">Cookies and tracking</h2>
     <p>With your consent we use the Meta pixel to measure which ads bring visitors. Without consent, we only count visits anonymously, without cookies. Details in the <a href="datenschutz.html">privacy policy</a>.</p>
     <div class="cookie-actions">
-      <button class="btn btn-ghost" type="button" data-consent="no">Reject</button>
-      <button class="btn btn-ghost" type="button" data-consent="yes">Accept</button>
+      <button class="btn" type="button" data-consent="no">Reject</button>
+      <button class="btn" type="button" data-consent="yes">Accept</button>
     </div>
   </div>
 
-  <script src="script.js?v=2026-12-04d"></script>
+  <script src="script.js?v=2026-12-13p"></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/SplitText.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="motion.js?v=2026-12-13p" defer></script>
 </body>
 </html>
