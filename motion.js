@@ -128,12 +128,6 @@
     });
   });
 
-  // ---------- Scene 4b: knowledge graph settles in ----------
-  gsap.fromTo(".graph img", { scale: 1.08, opacity: 0.6 }, {
-    scale: 1, opacity: 1, ease: "none",
-    scrollTrigger: { trigger: ".graph", start: "top 90%", end: "center 55%", scrub: true },
-  });
-
   // ---------- Scene 5: section headings rise once ----------
   if (window.SplitText) {
     document.fonts.ready.then(() => {
