@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to Set Up Zotero for Your Thesis</title>
-  <meta name="description" content="Set up Zotero for your thesis: app and Connector, sync, collections, importing from PubMed, finding PDFs, duplicates and citing in Word with APA 7.">
+  <title>Zotero tutorial for beginners: set it up for your literature review</title>
+  <meta name="description" content="Zotero tutorial for beginners: install the app and Connector, save papers and PDFs, sort them in folders, merge duplicates and cite in Word with APA 7.">
   <link rel="canonical" href="https://litreviewcoach.com/zotero-setup">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="How to set up Zotero for your thesis">
+  <meta property="og:title" content="Zotero tutorial for beginners: set it up for your literature review">
   <meta property="og:description" content="Seven steps from installing Zotero to your reference list in Word.">
   <meta property="og:image" content="https://litreviewcoach.com/og-image.png">
   <meta property="og:url" content="https://litreviewcoach.com/zotero-setup">
@@ -20,12 +20,12 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "How to set up Zotero for your thesis",
-    "description": "Seven steps from installing Zotero to citing in Word: Connector, sync, collections, PubMed import, PDFs, duplicates, APA 7.",
+    "headline": "Zotero tutorial for beginners: set it up for your literature review",
+    "description": "Seven steps from installing Zotero to citing in Word: Connector, sync, folders, PDFs, duplicates, APA 7.",
     "author": {"@type": "Person", "name": "Aron Mußhoff", "description": "Master's student in clinical psychology, founder of Literature Review Coach", "url": "https://litreviewcoach.com/#founder"},
     "publisher": {"@type": "Organization", "name": "Literature Review Coach", "url": "https://litreviewcoach.com/"},
     "datePublished": "2026-12-04",
-    "dateModified": "2026-12-04",
+    "dateModified": "2026-12-20",
     "mainEntityOfPage": "https://litreviewcoach.com/zotero-setup",
     "image": "https://litreviewcoach.com/og-image.png"
   }
@@ -48,51 +48,61 @@
   <main id="main" class="legal guide">
     <article class="wrap narrow">
       <p class="kicker">Guide</p>
-      <h1>How to set up Zotero for your thesis</h1>
-      <p class="guide-meta">By Aron Mußhoff, master's student in clinical psychology · Last updated 4 December 2026</p>
+      <h1>Zotero tutorial for beginners: set it up for your literature review</h1>
+      <p class="guide-meta">By Aron Mußhoff, master's student in clinical psychology · Last updated 20 December 2026</p>
 
-      <p class="guide-lead">Zotero is a free reference manager. It keeps your sources and PDFs in one place, and its Word plugin writes your citations and the reference list in APA 7 or any other style. You need two downloads: the Zotero app and the Zotero Connector for your browser. The Word plugin comes with the app.</p>
+      <p class="guide-lead">Zotero is a free program that collects your papers and PDFs and writes your reference list in Word. You need the Zotero app and the Zotero Connector for your browser. The Word plugin comes with the app. On 11 December my own thesis library had 269 papers, and this is how I work with it. Menu names are from Zotero 10 in English.</p>
 
       <ol class="guide-steps">
         <li>
           <h3>Install the app and the Connector</h3>
-          <p>Get both from <a href="https://www.zotero.org/download/" rel="noopener">zotero.org/download</a>. The Connector is a browser extension for Chrome, Firefox or Edge. In Safari it is already part of the app, you only switch it on in Safari's extension settings.</p>
+          <p>Get both from <a href="https://www.zotero.org/download/" rel="noopener">zotero.org/download</a>. Chrome, Firefox and Edge each have their own Connector. The one for Safari is already in the app, you switch it on in Safari's extension settings.</p>
+          <p>Restart Word once after that. There should be a Zotero tab now.</p>
         </li>
         <li>
-          <h3>Make a free account and turn on sync</h3>
-          <p>With an account, your library is backed up and you can use it on a second computer. Syncing the data is free and has no limit. For PDFs you get 300 MB for free, more storage costs extra. One thing Zotero warns about clearly: don't move the Zotero data folder into a cloud folder like Dropbox or iCloud. It can break your database. Use Zotero's own sync instead.<sup class="fn"><a href="#s1">1</a></sup></p>
+          <h3>Turn on sync</h3>
+          <p>Make a free account and log in under Settings, Sync. Then you have a backup and can use your library on a second computer. Your references and notes sync for free without a limit. For PDFs you get 300 MB, more costs extra.</p>
+          <p>Don't put the Zotero data folder into Dropbox or iCloud. Zotero warns that this very likely breaks the database.<sup class="fn"><a href="#s1">1</a></sup></p>
         </li>
         <li>
-          <h3>One collection for your thesis</h3>
-          <p>Create a collection with the name of your thesis. Inside it, make subcollections, for example one per chapter or one per database search. A source can sit in several collections at the same time without being copied. For screening, tags help: I would keep it simple with "include", "exclude" and "maybe".</p>
+          <h3>Save papers</h3>
+          <p>I save most papers with the Connector in Chrome. Log in through your library first, then open the page of the paper and click the Zotero button. If you have access to the PDF, Zotero usually saves it too.</p>
+          <p>If you only have a DOI, use the magic wand in the toolbar. It's called Add Item by Identifier and also takes a PubMed ID, an ISBN or an arXiv ID. You can paste several at once.<sup class="fn"><a href="#s2">2</a></sup> I tried it with 7 DOIs: all 7 papers were there after one paste, 3 of them with a PDF.</p>
+          <p>For a whole result list from PubMed, click Send to, Citation manager, Create file. Then open the file in Zotero with File, Import. No search string yet? Here is <a href="pubmed-search-string.html">how to build one for PubMed</a>.</p>
         </li>
         <li>
-          <h3>Getting sources in</h3>
-          <p>On an article page, click the Connector button in your browser. Zotero saves the details and, if it can get it, the PDF.</p>
-          <p>If you have a DOI, ISBN or PubMed ID, use Add Item by Identifier in Zotero's toolbar. You can paste several at once.<sup class="fn"><a href="#s2">2</a></sup></p>
-          <p>From PubMed, export the whole result list: Send to, then Citation manager, then Create file. You get an .nbib file. In Zotero you load it with File, then Import. If you don't have a string yet, here is <a href="pubmed-search-string.html">how to build a PubMed search string</a>.</p>
+          <h3>Get the missing PDFs</h3>
+          <p>Right-click a paper and choose Find Full Text. In older versions it was called Find Available PDF. For licensed papers you need the university network or the VPN.</p>
+          <p>You can also pick your library under Settings, General, Locate, Resolver. Then Library Lookup opens your library's page for this paper.<sup class="fn"><a href="#s3">3</a></sup></p>
+          <p>Some PDFs will still be missing. On 18 December 560 entries in my Zotero had no open PDF. For those I go to each page one by one.</p>
         </li>
         <li>
-          <h3>PDFs</h3>
-          <p>Right-click an item and choose Find Available PDF. Zotero tries the publisher page and looks for open-access copies. For licensed PDFs this only works inside your university network or with the university VPN on. You can also enter your library's link resolver under Settings, Advanced, General, OpenURL. Then Library Lookup takes you to your library's access for that item.<sup class="fn"><a href="#s3">3</a></sup></p>
+          <h3>Make a folder for what you read first</h3>
+          <p>Zotero calls folders collections. At the start I make one with the most important studies. When I have read a paper, I move it to another folder for read papers. If I need more studies later, I add them by hand.</p>
+          <p>A paper can be in several collections without being copied. If you remove it from one, it stays in your library.<sup class="fn"><a href="#s4">4</a></sup></p>
         </li>
         <li>
-          <h3>Clean up</h3>
-          <p>Zotero collects duplicates in "Duplicate Items" on the left. Merge them there, don't delete them. Then look at each new item once. Title, authors, year and journal must be right, because your reference list can only be as good as these fields.<sup class="fn"><a href="#s4">4</a></sup> If you got sources from a chatbot, <a href="check-chatgpt-references.html">check that they are real</a> before they go in.</p>
+          <h3>Merge duplicates</h3>
+          <p>I often have the same study twice. Zotero shows these under Duplicate Items on the left, and there you can merge them, also when they have notes. Don't just delete one of the two, because then its folders and tags are gone.<sup class="fn"><a href="#s5">5</a></sup></p>
+          <p>A journal article and its working paper are two different sources. Keep both.</p>
+          <p>Then look at the details of each paper, above all authors and year, because Zotero copies them into your reference list. If a source came from a chatbot, <a href="check-chatgpt-references.html">check that it is real</a> first.</p>
         </li>
         <li>
           <h3>Cite in Word</h3>
-          <p>Word gets a Zotero tab. Click Add/Edit Citation, type an author or a word from the title and pick the source. The first time, Zotero asks for the citation style. Choose APA 7th edition or whatever your university wants. You can change it later under Document Preferences. At the end of your text, Add/Edit Bibliography inserts the reference list. It updates itself when you add citations.<sup class="fn"><a href="#s5">5</a></sup></p>
-          <p>Don't type into a citation by hand. Fix the item in Zotero and click Refresh. Unlink Citations turns everything into plain text. Use it only on a copy of your final version.</p>
+          <p>Click Add/Edit Citation in the Zotero tab, type the author and pick the paper. You have to do this for every citation. Zotero doesn't notice by itself when you mention a study, and that annoyed me the most at the beginning.</p>
+          <p>Be careful when one author has several papers. It's easy to pick the right author and the wrong study. I check the year and the title in my library before I click.</p>
+          <p>You choose APA 7 or another style once, and you can change it later in Document Preferences. Add/Edit Bibliography puts the reference list where your cursor is. New citations show up there by themselves.</p>
+          <p>If something in the list is wrong, correct it in Zotero and click Refresh in Word. Changes you type into the list yourself are overwritten. Unlink Citations turns everything into plain text and can't be undone, so only use it in a copy.<sup class="fn"><a href="#s6">6</a></sup></p>
+          <p>Google Docs works too. The Connector adds a Zotero menu there.<sup class="fn"><a href="#s7">7</a></sup></p>
         </li>
       </ol>
 
       <aside class="guide-cta" aria-labelledby="cta-h">
-        <h2 id="cta-h">How my prompt helps with this</h2>
-        <p>I'm Aron, a master's student in clinical psychology. The literature search for my own master's thesis took most of my semester break, so I turned it into a prompt for ChatGPT and Claude: the Literature Review Assistant. Phase 2 walks you through the Zotero setup with exact menu paths for your system. Phase 4 gives you a collection and tag scheme for screening, and Phase 5 gets your first citation and the reference list into Word.</p>
+        <h2 id="cta-h">Before Zotero: your question</h2>
+        <p>Zotero sorts what you find. What you search for depends on your research question. For that I have a free prompt for ChatGPT and Claude, Phase 0. You type in your topic and get a question you can search, with synonyms and criteria. No email, no sign-up.</p>
+        <p>The full prompt has 7 phases and costs $6.99 once. It also covers the Zotero setup, the import and citing in Word. It doesn't write your thesis.</p>
         <div class="guide-cta-actions">
-          <a class="btn btn-cta" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt – $6.99</a>
-          <a class="link-arrow" data-free="guide-zotero" href="/#free">Try Phase 0 free</a>
+          <a class="btn btn-cta" data-free="guide-zotero" href="/#free">Try Phase 0 free</a>
         </div>
       </aside>
 
@@ -102,11 +112,13 @@
 
       <h2 id="sources">Sources</h2>
       <ol class="guide-sources">
-        <li id="s1">Zotero Documentation: Syncing. <a href="https://www.zotero.org/support/sync" rel="noopener">zotero.org/support/sync</a>; storage plans: <a href="https://www.zotero.org/storage" rel="noopener">zotero.org/storage</a></li>
-        <li id="s2">Zotero Documentation: Adding items to Zotero. <a href="https://www.zotero.org/support/adding_items_to_zotero" rel="noopener">zotero.org/support/adding_items_to_zotero</a></li>
-        <li id="s3">Zotero Documentation: Locate and Advanced settings. <a href="https://www.zotero.org/support/locate" rel="noopener">zotero.org/support/locate</a>, <a href="https://www.zotero.org/support/preferences/advanced" rel="noopener">zotero.org/support/preferences/advanced</a></li>
-        <li id="s4">Zotero Documentation: Duplicate detection. <a href="https://www.zotero.org/support/duplicate_detection" rel="noopener">zotero.org/support/duplicate_detection</a></li>
-        <li id="s5">Zotero Documentation: Word processor plugin usage. <a href="https://www.zotero.org/support/word_processor_plugin_usage" rel="noopener">zotero.org/support/word_processor_plugin_usage</a></li>
+        <li id="s1">Zotero Documentation: <a href="https://www.zotero.org/support/sync" rel="noopener">Syncing</a></li>
+        <li id="s2">Zotero Documentation: <a href="https://www.zotero.org/support/adding_items_to_zotero" rel="noopener">Adding items to Zotero</a></li>
+        <li id="s3">Zotero Documentation: <a href="https://www.zotero.org/support/locate" rel="noopener">Locate</a>; menu names checked in Zotero 10.0.11</li>
+        <li id="s4">Zotero Documentation: <a href="https://www.zotero.org/support/collections_and_tags" rel="noopener">Collections and tags</a></li>
+        <li id="s5">Zotero Documentation: <a href="https://www.zotero.org/support/duplicate_detection" rel="noopener">Duplicate detection</a></li>
+        <li id="s6">Zotero Documentation: <a href="https://www.zotero.org/support/word_processor_plugin_usage" rel="noopener">Using the Word plugin</a></li>
+        <li id="s7">Zotero Documentation: <a href="https://www.zotero.org/support/google_docs" rel="noopener">Google Docs</a></li>
       </ol>
     </article>
   </main>
