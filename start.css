@@ -84,17 +84,16 @@ summary::-webkit-details-marker{display:none}
   /* Ein gerendertes Bild, durch ein oder zwei Fenster gesehen. --iw Bildbreite, --cx Mitte des Ausschnitts, --o/--u oben und unten */
   .fenster{--ih:calc(var(--iw)*.4583);position:relative;overflow:hidden;height:calc((var(--u) - var(--o))*var(--ih))}
   .regal{--o:0;--u:.95}
-  .regal .raum>img,.regal .raum>video{mask-image:linear-gradient(transparent,var(--tinte) 3.2%)}
-  .blatt{display:none}
+  .regal .raum>picture>img,.regal .raum>video{mask-image:linear-gradient(transparent,var(--tinte) 3.2%)}
   .raum{position:absolute;left:calc(50% - var(--cx)*var(--iw));top:calc(var(--o)*var(--ih)*-1);width:var(--iw);height:var(--ih)}
-  .raum>img,.raum>video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:fill}
-  .raum>video{opacity:0;transition:opacity .14s linear}
+  .raum>picture>img,.raum>video{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:fill}
+  .raum>video{opacity:0}
   .raum>video.an{opacity:1}
   .griff{position:absolute;left:var(--x);top:var(--y);width:var(--b);height:var(--t);--focus:var(--karte)}
   .griff::before{content:"";position:absolute;inset:0;background:var(--licht);opacity:0;clip-path:polygon(var(--form));transition:opacity .18s var(--ease-out)}
   .griff[aria-expanded=true]{pointer-events:none}
   @media(hover:hover){.griff:hover::before{opacity:1}}
-  .phase{transition:opacity .22s var(--ease-out)}
+  .phase{transition:opacity .4s var(--ease-out)}
   .phase[hidden]{display:none}
   .laeuft .phase{opacity:0;transition-duration:.08s}
   .seite,.phase.eine{position:absolute;left:0;top:0;transform-origin:0 0}
@@ -105,21 +104,37 @@ summary::-webkit-details-marker{display:none}
   .seite .probe{font:400 37px/1.08 var(--f-caslon-d);letter-spacing:-.015em;color:var(--leinen);overflow-wrap:anywhere;text-wrap:balance}
   .seite .text{font-size:18px;line-height:1.5;color:var(--tinte)}
   @media(min-width:1080px) and (max-width:1340px){.seite .probe{font-size:31px}}
+  .blaettern,.nur-klein{display:none}
+  .griff:active::before{opacity:1}
+  /* Handy und Tablet: eigene Szene im Hochformat, Regal oben, davor eine Stufe für das offene Buch */
   @media(max-width:1079px){
-    .baende{--iw:162vw;--cx:.31}
-    .regal{--u:.93}
-    .blatt{display:block;--iw:218vw;--cx:.735;--o:.19;--u:.93}
-  }
-  @media(max-width:699px){
-    .baende{--iw:252vw;--cx:.312}
-    .blatt{--iw:420vw;--cx:.816}
-    .phase.eine .seite{position:static;padding:0}
-    .phase.eine{display:flex;flex-direction:column;gap:20px;padding:22px 14px 16px 22px}
+    .nur-gross{display:none}
+    .nur-klein{display:inline}
+    .baende{--iw:min(231vw,1080px);--cx:.503;padding-bottom:20px;background:#d7cfc3}
+    .baende::before{height:50%;bottom:auto;background:linear-gradient(90deg,#fffdf3,#fef8ee,#f1ebe1,#eee8df,#eae4dc,#dfd9d2,#d8d3cc,#cec9c3,#ccc8c1)}
+    .fenster{--ih:calc(var(--iw)*.85)}
+    .regal{--o:.02;--u:1}
+    .regal .raum>picture>img,.regal .raum>video{mask-image:none}
+    .regal .raum{mask-image:linear-gradient(transparent 2%,var(--tinte) 5%,var(--tinte) 97%,transparent)}
+    .griff{left:var(--hx);top:var(--hy);width:var(--hb);height:var(--ht)}
+    .griff::before{--licht:rgb(255 236 214/.3);clip-path:polygon(var(--hform))}
+    .wink .griff::before{animation:wink .7s var(--ease-out) calc(var(--n)*95ms)}
+    .phase.eine{display:flex;flex-direction:column;gap:12px;padding:16px 8px 10px 14px}
     .phase.eine[hidden]{display:none}
-    .phase.eine .probe{font-size:33px}
-    .phase.eine .s-li .nr{display:none}
-    @media(max-width:384px){.phase.eine .probe{font-size:29px}}
+    .phase.eine .seite{position:static;padding:0}
     .phase.eine .s-re{flex:1}
+    .phase.eine .s-li .nr{display:none}
+    .phase.eine .probe{font-size:25px}
+    .phase.eine .text{font-size:15.5px;line-height:1.42}
+    .phase.eine .nr{padding-top:8px}
+    .blaettern{display:flex;justify-content:center;align-items:center;gap:20px;font:400 20px/1 var(--f-caslon)}
+    .blaettern b{font-weight:400}
+    .blaettern p{min-width:7em;text-align:center}
+    .blaettern button{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--leinen);transition:opacity .2s,transform .2s var(--ease-out)}
+    .blaettern button:active{transform:scale(.94)}
+    .blaettern button:disabled{opacity:.28}
+    .blaettern button::before{content:"";width:10px;height:10px;border:solid var(--folie);border-width:0 2px 2px 0;transform:translateX(-2px) rotate(-45deg)}
+    .blaettern .zurueck::before{transform:translateX(2px) rotate(135deg)}
   }
 
   /* Schluss: Lücke gefüllt, dann der Rückdeckel */
@@ -286,5 +301,6 @@ summary::-webkit-details-marker{display:none}
   .doppel li a{min-height:44px}
   @media(max-width:860px){.paket{grid-template-columns:minmax(0,1fr)}.paket>div:first-child{padding:72px 24px 24px}.paket .vault{min-height:0;height:430px;margin-bottom:24px}.paket .btn{width:100%}.vault{font-size:13px}.vault:is([data-stand=graph],[data-stand=streit]) .kopf{font-size:12px}}
 }
+@keyframes wink{40%{opacity:1}}
 @keyframes weg{to{opacity:0}}
 @keyframes da{from{opacity:0}to{opacity:1}}
