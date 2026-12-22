@@ -15,9 +15,11 @@ const legen=()=>{const raum=raeume[schmal.matches?1:0];if(halter.parentNode!==ra
   phasen.forEach((p,i)=>{const [l,r]=p.children;p.classList.toggle('eine',handy.matches);if(handy.matches){setz(p,Q[i][1]);setz(l);setz(r)}else{setz(p);setz(l,Q[i][0]);setz(r,Q[i][1])}})};
 const stand=i=>{bilder.forEach(b=>b.src=S[i]);return bilder[0].decode().catch(()=>{})};
 // Bild und Film erst laden, wenn jemand auf ein Buch zeigt
-const geholt=new Set();
-const holen=i=>{if(geholt.has(i))return;geholt.add(i);new Image().src=S[i];if(!schmal.matches&&!ruhig.matches)fetch(F[i]).catch(()=>{})};
-const spielen=(i,n)=>new Promise(fertig=>{const uhr=setTimeout(fertig,3000),ende=()=>{clearTimeout(uhr);fertig()};film.onended=ende;film.onerror=ende;film.oncanplay=()=>{film.oncanplay=null;if(n!==lauf)return;film.classList.add('an');film.play().catch(ende)};film.src=F[i];film.load()});
+const geholt=new Set(),filme=[];
+// Film ganz laden und aus dem Speicher abspielen: unabhängig von Teilabrufen (Range), die Cloudflare Pages nicht liefert
+const filmHolen=i=>filme[i]||(filme[i]=fetch(F[i]).then(a=>{if(!a.ok)throw 0;return a.blob()}).then(b=>URL.createObjectURL(b)).catch(()=>{filme[i]=null;return null}));
+const holen=i=>{if(geholt.has(i))return;geholt.add(i);new Image().src=S[i];if(!schmal.matches&&!ruhig.matches)filmHolen(i)};
+const spielen=(i,n)=>new Promise(fertig=>{const uhr=setTimeout(fertig,3000),ende=()=>{clearTimeout(uhr);fertig()};film.onended=ende;film.onerror=ende;film.oncanplay=()=>{film.oncanplay=null;if(n!==lauf)return;film.classList.add('an');film.play().catch(ende)};filmHolen(i).then(u=>{if(n!==lauf||!u)return ende();film.src=u;film.load()})});
 const oeffnen=async i=>{if(i===auf)return;auf=i;const n=++lauf;griffe.forEach((g,k)=>g.setAttribute('aria-expanded',k===i));B.classList.add('laeuft');
   if(!schmal.matches&&!ruhig.matches)await spielen(i,n);if(n!==lauf)return;
   await stand(i);if(n!==lauf)return;film.classList.remove('an');phasen.forEach((p,k)=>p.hidden=k!==i);requestAnimationFrame(()=>B.classList.remove('laeuft'))};
