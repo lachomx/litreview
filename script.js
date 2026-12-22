@@ -223,7 +223,7 @@ if ("IntersectionObserver" in window) {
       gcEvent(`abschnitt-${en.target.id}`, "Abschnitt gesehen");
     });
   }, { rootMargin: "-45% 0px -45% 0px" });
-  ["review", "how", "free", "example", "obsidian", "offer", "faq", "final"].forEach((id) => {
+  ["review", "how", "free", "example", "obsidian", "offer", "guides", "faq", "final"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) so.observe(el);
   });
@@ -250,3 +250,7 @@ if (trackingConfigured) {
     });
   });
 }
+
+// Menü (Popover) schließen, wenn ein Sprunglink auf derselben Seite angetippt wird
+const menue = document.getElementById("menue");
+if (menue && menue.hidePopover) menue.addEventListener("click", (e) => { if (e.target.closest("a") && menue.matches(":popover-open")) menue.hidePopover(); });

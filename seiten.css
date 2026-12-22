@@ -48,19 +48,14 @@ a{text-underline-offset:.22em;text-decoration-thickness:1px}
 .site-header,.site-footer{background:var(--leinen) var(--tuch) center/cover;color:var(--folie)}
 .site-header :focus-visible,.site-footer :focus-visible{outline-color:var(--folie)}
 .site-header{position:sticky;top:0;z-index:20}
-.header-inner{display:flex;justify-content:space-between;align-items:center;height:68px}
+.header-inner{display:flex;gap:var(--s5);align-items:center;height:68px}
 .brand{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .brand-mark,.brand-long{display:none}
 .brand-short{font:400 27px/1 var(--f-caslon-d)}
 .btn-small{min-height:44px;padding:0 20px;background:var(--folie);color:var(--leinen);font-size:16px}
 .btn-small:hover{background:var(--papier)}
-.site-footer{padding:var(--s6) 0;font-size:15px}
-.footer-inner{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s5);justify-content:space-between;align-items:center}
-.footer-inner nav{display:flex;flex-wrap:wrap;gap:0 var(--s5)}
-.footer-inner nav>*{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
-.footer-inner nav>[hidden]{display:none}
-.footer-inner nav>:hover{text-decoration:underline;text-underline-offset:.22em}
-.footer-inner .fine{flex-basis:100%;color:inherit}
+.haupt{margin-left:auto}
+.site-footer{padding:var(--s7) 0 var(--s6)}
 
 /* Lesespalte */
 .legal{padding:clamp(48px,6vw,88px) 0 clamp(72px,9vw,136px)}
@@ -143,8 +138,9 @@ pre.code .tag{color:var(--stein)}
   .code-bar{padding-left:var(--s4)}
   pre.code{padding:var(--s4)}
   .lead-form .btn,.guide-cta-actions .btn{width:100%}
-  .footer-inner{display:block}
-  .cookie{padding:var(--s4);bottom:12px}
+    .cookie{padding:var(--s4);bottom:12px}
   .cookie p{font-size:14px;line-height:1.45}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media(max-width:1100px){.header-inner{gap:var(--s4)}.header-inner>.btn{margin-left:auto}.brand{margin-right:auto}.haupt{margin:0}}

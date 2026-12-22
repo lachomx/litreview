@@ -14,7 +14,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#6a0f1b">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236a0f1b'/%3E%3Ccircle cx='14' cy='14' r='6.5' fill='none' stroke='%23f1dfc9' stroke-width='3'/%3E%3Cpath d='M19 19l6 6' stroke='%23f1dfc9' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="seiten.css?v=2026-12-22">
+  <link rel="stylesheet" href="seiten.css?v=2026-12-22b">
+  <link rel="stylesheet" href="wege.css?v=2026-12-22">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -40,7 +41,9 @@
         <span class="brand-long">Literature Review Assistant</span>
         <span class="brand-short" aria-hidden="true">LitReview</span>
       </a>
+      <nav class="haupt" aria-label="Main"><ul id="menue" popover><li class="nur-menue"><button type="button" popovertarget="menue" popovertargetaction="hide">Close</button></li><li class="nur-menue"><a href="/">Start page</a></li><li><a href="/#how">How it works</a></li><li><a href="obsidian.html">Obsidian</a></li><li><a href="/#guides">Guides</a></li><li><a href="/#offer">Pricing</a></li><li><a href="kontakt.html">Contact</a></li></ul></nav>
       <a class="btn btn-small" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get it – $6.99</a>
+      <button class="menue-knopf" type="button" popovertarget="menue">Menu</button>
     </div>
   </header>
 
@@ -121,17 +124,13 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p>© <span data-year>2026</span> Literature Review Assistant</p>
-      <nav aria-label="Legal">
-        <a href="/">Start page</a>
-        <a href="kontakt.html">Contact</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <button class="linklike" type="button" data-cookie-settings hidden>Cookie settings</button>
-      </nav>
-      <p class="fine">Not affiliated with OpenAI, Anthropic or Zotero.</p>
-    </div>
+  <div class="wrap"><div class="wege">
+    <div><h3>The prompt</h3><ul><li><a href="/#how">How it works</a></li><li><a href="/#free">Try Phase 0 free</a></li><li><a href="obsidian.html">Obsidian pack</a></li><li><a href="/#offer">Pricing</a></li></ul></div>
+    <div><h3>Free guides</h3><ul><li><a href="check-chatgpt-references.html">Check ChatGPT references</a></li><li><a href="pubmed-search-string.html">PubMed search string</a></li><li><a href="zotero-setup.html">Zotero setup</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="kontakt.html">Contact</a></li><li><a href="feedback.html">Give feedback</a></li><li><a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a></li></ul></div>
+    <div><h3>Legal</h3><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="youtube-privacy.html">YouTube Uploader Privacy</a></li><li><a href="youtube-terms.html">YouTube Uploader Terms</a></li><li><button type="button" data-cookie-settings hidden>Cookie settings</button></li></ul></div>
+    <p>© <span data-year>2026</span> Literature Review Assistant. Not affiliated with OpenAI, Anthropic or Zotero.</p>
+  </div></div>
   </footer>
 
   <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-labelledby="cookie-h" hidden>
@@ -143,6 +142,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=2026-12-13r"></script>
+  <script src="script.js?v=2026-12-22"></script>
 </body>
 </html>

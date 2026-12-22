@@ -20,6 +20,7 @@
   <link rel="preload" as="font" href="fonts/libre-caslon-display-latin.woff2" type="font/woff2" crossorigin>
   <link rel="preload" as="font" href="fonts/hanken-grotesk-latin.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="start.css?v=2026-12-22e">
+  <link rel="stylesheet" href="wege.css?v=2026-12-22">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,7 +66,7 @@
 <div class="einband">
 <a class="sprung" href="#main">Skip to content</a>
 <header class="buehne" id="top">
-  <nav aria-label="Main"><ul><li><a href="#how">How it works</a></li><li><a href="#example">Proof</a></li><li><a href="#obsidian">Obsidian</a></li><li><a href="#offer">Pricing</a></li></ul><a class="marke" href="#top" aria-label="LitReview, back to top">LitReview</a><a class="rechts" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get it, $6.99</a></nav>
+  <nav aria-label="Main"><ul id="menue" popover><li class="nur-menue"><button type="button" popovertarget="menue" popovertargetaction="hide">Close</button></li><li><a href="#how">How it works</a></li><li><a href="#example">Proof</a></li><li><a href="obsidian.html">Obsidian</a></li><li><a href="#guides">Guides</a></li><li><a href="#offer">Pricing</a></li><li class="nur-menue"><a href="#free">Try Phase 0 free</a></li><li class="nur-menue"><a href="kontakt.html">Contact</a></li></ul><a class="marke" href="#top" aria-label="LitReview, back to top">LitReview</a><a class="rechts" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get it, $6.99</a><button class="menue-knopf" type="button" popovertarget="menue">Menu</button></nav>
   <div class="foto"><div><picture><source media="(max-width:860px)" srcset="img/regal/luecke-1500.webp"><img fetchpriority="high" src="img/regal/luecke.webp" alt="A shelf of theses bound in dark red cloth. In the middle, where one book should stand, is a blank white placeholder." width="2400" height="898"></picture><picture><source media="(max-width:860px)" srcset="img/regal/voll-1500.webp"><img class="buch" src="img/regal/voll.webp" alt="" width="2400" height="898"></picture><p class="karte"><span>This one<br>doesn’t exist.</span></p></div></div>
   <div><div class="titel"><h1>Your thesis deserves sources that actually exist.</h1></div>
   <div class="fuss"><p>One prompt for ChatGPT and Claude. It takes you from a vague topic to a reference list in APA&nbsp;7.</p><a class="btn" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt, $6.99</a><a class="frei" data-free="hero" href="#free">Try Phase 0 free</a></div></div>
@@ -135,6 +136,11 @@ Start now with Phase 0.</pre></div>
   <p class="notiz">PDFs by email right after payment. Secure checkout via Stripe.</p>
 </section>
 <section class="person" id="founder"><img src="img/aron.webp" alt="Aron, founder of Literature Review Coach" width="560" height="700" loading="lazy"><div><h2>I built this for my own thesis first.</h2><p>I’m Aron, a master’s student in clinical psychology. The literature search for my master’s thesis took most of my semester break. Weeks, not days.</p><p>So I worked out a better process and automated as much of it as I could. With this prompt, the same search now takes me a few hours. I’m not an agency, and I’m not affiliated with OpenAI, Anthropic or Zotero. If something doesn’t work for you, <a href="kontakt.html">write to me</a>.</p></div></section>
+<section class="anleitungen" id="guides"><header><h2>Free guides.</h2><p>Three parts of the search, step by step. No email, no sign-up.</p></header><ul>
+    <li><a href="check-chatgpt-references.html"><b>Check if ChatGPT’s references are real</b><span>Five checks and an example with a real reference</span></a></li>
+    <li><a href="pubmed-search-string.html"><b>Build a PubMed search string</b><span>Seven steps and a full string to copy</span></a></li>
+    <li><a href="zotero-setup.html"><b>Set up Zotero</b><span>From installing it to your reference list in Word</span></a></li>
+  </ul></section>
 <section class="fragen" id="faq"><h2>Questions before you buy.</h2><div>
     <details><summary>Is this allowed at my university?</summary><p>That depends on your institution's rules on AI use. The prompt reminds you to check them and to disclose AI use where required. It never queries licensed databases for you and never downloads paywalled PDFs.</p></details>
     <details><summary>Does it work without university access?</summary><p>Yes. Enter "none" as your university and the prompt switches to open databases and legal routes such as open access, public libraries and interlibrary loan.</p></details>
@@ -149,18 +155,13 @@ Start now with Phase 0.</pre></div>
 <div class="foto voll"><div><picture><source media="(max-width:860px)" srcset="img/regal/voll-1500.webp"><img src="img/regal/voll.webp" alt="The same shelf, now with a real bound thesis in the gap" width="2400" height="898" loading="lazy"></picture></div></div>
 <footer class="deckel rueck" id="final"><div class="stoff" aria-hidden="true"></div>
   <div class="titel"><h2>Start your search with a plan tonight.</h2><p>Seven phases, tested strings, sources you can check.</p><a class="btn linie" data-listing="claude" href="https://buy.stripe.com/6oUeVfbpq7Ea7qif4o0Jq01" target="_blank" rel="noopener">Get the prompt, $6.99</a></div>
-  <div class="links"><p>© <span data-year>2026</span>&nbsp;Literature Review Assistant. Not affiliated with OpenAI, Anthropic or Zotero.</p>
-        <a href="check-chatgpt-references.html">Guide: check ChatGPT references</a>
-        <a href="pubmed-search-string.html">Guide: PubMed search string</a>
-        <a href="zotero-setup.html">Guide: Zotero setup</a>
-        <a href="kontakt.html">Contact</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a>
-        <a href="youtube-privacy.html">YouTube Uploader Privacy</a>
-        <a href="youtube-terms.html">Terms</a>
-        <button type="button" data-cookie-settings hidden>Cookie settings</button>
-      </div></footer>
+  <div class="links"><div class="wege">
+    <div><h3>The prompt</h3><ul><li><a href="#how">How it works</a></li><li><a href="#free">Try Phase 0 free</a></li><li><a href="obsidian.html">Obsidian pack</a></li><li><a href="#offer">Pricing</a></li></ul></div>
+    <div><h3>Free guides</h3><ul><li><a href="check-chatgpt-references.html">Check ChatGPT references</a></li><li><a href="pubmed-search-string.html">PubMed search string</a></li><li><a href="zotero-setup.html">Zotero setup</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="kontakt.html">Contact</a></li><li><a href="feedback.html">Give feedback</a></li><li><a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a></li></ul></div>
+    <div><h3>Legal</h3><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="youtube-privacy.html">YouTube Uploader Privacy</a></li><li><a href="youtube-terms.html">YouTube Uploader Terms</a></li><li><button type="button" data-cookie-settings hidden>Cookie settings</button></li></ul></div>
+    <p>© <span data-year>2026</span> Literature Review Assistant. Not affiliated with OpenAI, Anthropic or Zotero.</p>
+  </div></div></footer>
   <!-- Cookie banner: shown only when a pixel ID is set in script.js -->
   <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-labelledby="cookie-h" hidden>
     <h2 id="cookie-h">Cookies and tracking</h2>
@@ -171,7 +172,7 @@ Start now with Phase 0.</pre></div>
     </div>
   </div>
 </div>
-<script src="script.js?v=2026-12-13r"></script>
+<script src="script.js?v=2026-12-22"></script>
 <script src="vault.js?v=2026-12-22" defer></script>
 <script src="regal.js?v=2026-12-22e" defer></script>
 </body>

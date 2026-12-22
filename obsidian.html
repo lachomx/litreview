@@ -18,13 +18,14 @@
   <link rel="preload" as="font" href="fonts/hanken-grotesk-latin.woff2" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="start.css?v=2026-12-22e">
   <link rel="stylesheet" href="obsidian.css?v=2026-12-22b">
+  <link rel="stylesheet" href="wege.css?v=2026-12-22">
   <noscript><style>.obs .schritt{opacity:1}.obs .antwort[hidden]{display:grid}</style></noscript>
 </head>
 <body>
 <div class="einband obs">
 <a class="sprung" href="#main">Skip to content</a>
 <header class="held" id="top">
-  <nav aria-label="Main"><ul><li><a href="#build">How it builds</a></li><li><a href="#ask">Ask it</a></li><li><a href="#need">What you need</a></li></ul><a class="marke" href="index.html" aria-label="LitReview, home page">LitReview</a><a class="rechts" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both, $9.99</a></nav>
+  <nav aria-label="Main"><ul id="menue" popover><li class="nur-menue"><button type="button" popovertarget="menue" popovertargetaction="hide">Close</button></li><li class="nur-menue"><a href="index.html">Start page</a></li><li><a href="#build">How it builds</a></li><li><a href="#ask">Ask it</a></li><li><a href="#need">What you need</a></li><li><a href="index.html#guides">Guides</a></li><li class="nur-menue"><a href="index.html#offer">Pricing</a></li><li class="nur-menue"><a href="kontakt.html">Contact</a></li></ul><a class="marke" href="index.html" aria-label="LitReview, home page">LitReview</a><a class="rechts" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both, $9.99</a><button class="menue-knopf" type="button" popovertarget="menue">Menu</button></nav>
   <div><div><h1>Ask your own sources.</h1><p>The Obsidian pack is a second prompt. It takes the studies you sorted in Zotero and builds a small knowledge base in Obsidian. You can read it like a wiki and ask it questions later.</p><div class="aktion"><a class="btn" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both, $9.99</a><a href="#build">Watch it build</a></div></div>
   <figure class="graph" data-alt="Graph view of a large knowledge base: six topics, each surrounded by many study notes"><figcaption>Illustration of a larger vault</figcaption></figure></div>
 </header>
@@ -63,18 +64,13 @@
 </section>
 </main>
 <footer class="ende" id="final"><h2>Get both prompts.</h2><p>The 7-phase prompt and the Obsidian pack. One-time, plus tax where applicable. PDFs by email right after payment. LitReview is independent and not affiliated with Obsidian or Zotero.</p><div class="aktion"><a class="btn hell" data-listing="claude-obsidian" href="https://buy.stripe.com/28E4gBdxy6A6bGy09u0Jq02" target="_blank" rel="noopener">Get both, $9.99</a><a href="index.html#offer">Only the prompt, $6.99</a></div>
-  <div class="links"><p>© <span data-year>2026</span>&nbsp;Literature Review Assistant. Not affiliated with OpenAI, Anthropic or Zotero.</p>
-        <a href="check-chatgpt-references.html">Guide: check ChatGPT references</a>
-        <a href="pubmed-search-string.html">Guide: PubMed search string</a>
-        <a href="zotero-setup.html">Guide: Zotero setup</a>
-        <a href="kontakt.html">Contact</a>
-        <a href="impressum.html">Impressum</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a>
-        <a href="youtube-privacy.html">YouTube Uploader Privacy</a>
-        <a href="youtube-terms.html">Terms</a>
-        <button type="button" data-cookie-settings hidden>Cookie settings</button>
-      </div></footer>
+  <div class="links"><div class="wege">
+    <div><h3>The prompt</h3><ul><li><a href="index.html#how">How it works</a></li><li><a href="index.html#free">Try Phase 0 free</a></li><li><a href="obsidian.html">Obsidian pack</a></li><li><a href="index.html#offer">Pricing</a></li></ul></div>
+    <div><h3>Free guides</h3><ul><li><a href="check-chatgpt-references.html">Check ChatGPT references</a></li><li><a href="pubmed-search-string.html">PubMed search string</a></li><li><a href="zotero-setup.html">Zotero setup</a></li></ul></div>
+    <div><h3>Contact</h3><ul><li><a href="kontakt.html">Contact</a></li><li><a href="feedback.html">Give feedback</a></li><li><a href="https://www.youtube.com/@litreview_coach" rel="noopener">YouTube</a></li></ul></div>
+    <div><h3>Legal</h3><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="youtube-privacy.html">YouTube Uploader Privacy</a></li><li><a href="youtube-terms.html">YouTube Uploader Terms</a></li><li><button type="button" data-cookie-settings hidden>Cookie settings</button></li></ul></div>
+    <p>© <span data-year>2026</span> Literature Review Assistant. Not affiliated with OpenAI, Anthropic or Zotero.</p>
+  </div></div></footer>
   <!-- Cookie banner: shown only when a pixel ID is set in script.js -->
   <div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-labelledby="cookie-h" hidden>
     <h2 id="cookie-h">Cookies and tracking</h2>
@@ -85,7 +81,7 @@
     </div>
   </div>
 </div>
-<script src="script.js?v=2026-12-13r"></script>
+<script src="script.js?v=2026-12-22"></script>
 <script src="graph.js?v=2026-12-22b" defer></script>
 <script src="vault.js?v=2026-12-22" defer></script>
 </body>
