@@ -251,9 +251,9 @@ summary::-webkit-details-marker{display:none}
   .links button[hidden]{display:none}
   @media(max-width:860px){.links p{text-align:left}.cookie{padding:var(--s4);bottom:12px}.cookie h2{font-size:19px}.cookie p{font-size:14px;line-height:1.45;margin-top:4px}.cookie>div{margin-top:var(--s3)}.cookie .btn{min-height:44px}.gratis{grid-template-columns:minmax(0,1fr)}.bogen>div{padding-left:var(--s4)}.bogen pre{padding:var(--s4);max-height:360px}}
   /* Obsidian-Abschnitt und Vault-Graph (vault.js), auch auf obsidian.html */
-  .vault{--v-hell:#fff;--v-lila:#b59bff;--v-karte:#33284f;--v-leise:#b3a7cf;--v-linie:#8d76c9;position:relative;font:400 15px/1.3 var(--f-hanken)}
+  .vault{--v-hell:#1f1719;--v-lila:#4a1666;--v-studie:#a27fb6;--v-karte:#f6f1ea;--v-leise:#6d6365;--v-linie:#a58cb4;position:relative;font:400 15px/1.3 var(--f-hanken)}
   .vault svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .vault text{fill:var(--v-hell);paint-order:stroke;stroke:var(--v-grund,#271e42);stroke-width:0;stroke-linejoin:round}
+  .vault text{fill:var(--v-hell);paint-order:stroke;stroke:var(--v-grund,#fff);stroke-width:0;stroke-linejoin:round}
   .vault:is([data-stand=graph],[data-stand=streit]) text{stroke-width:5px}
   .vault .leise{fill:var(--v-leise)}
   .vault .ordner{fill:var(--v-lila)}
@@ -265,23 +265,24 @@ summary::-webkit-details-marker{display:none}
   .vault .nur-liste,.vault .nur-karte{opacity:0;transition:opacity .2s}
   .vault[data-stand=liste] .nur-liste,.vault[data-stand=karten] .nur-karte{opacity:1;transition:opacity .4s .7s}
   .vault[data-stand=karten] .kopf{font-weight:600}
-  .vault:is([data-stand=graph],[data-stand=streit]) rect{fill:var(--v-hell)}
+  .vault:is([data-stand=graph],[data-stand=streit]) rect{fill:var(--v-studie)}
+  .vault.hat-fokus .an rect{fill:var(--v-lila)}
   .vault:is([data-stand=graph],[data-stand=streit]) .kopf{font-size:14px;fill:var(--v-leise)}
   .vault g.studie,.vault g.thema{transition:opacity .3s}
   .vault.hat-fokus :is(.studie,.thema):not(.an){opacity:.22}
   .vault.hat-fokus line{opacity:.1}
-  .vault.hat-fokus line.an{opacity:1;stroke:var(--v-hell)}
+  .vault.hat-fokus line.an{opacity:1;stroke:var(--v-lila);stroke-width:2}
   .vault.hat-fokus .an .kopf{fill:var(--v-hell)}
-  .paket{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch;margin-bottom:clamp(88px,10vw,152px);background:var(--obs-nacht);color:var(--obs-hell);--obs-nacht:#271e42;--obs-hell:#fff;--obs-leise:#c4b9dd;--obs-violett:#6d3bd8;--obs-tief:#5a2bbd;--focus:var(--obs-hell)}
+  .paket{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch;margin-bottom:clamp(88px,10vw,152px);--obs-violett:#4a1666;--obs-tief:#340d49;--focus:#4a1666}
   .paket>div:first-child{padding:clamp(72px,8vw,128px) 0 clamp(72px,8vw,128px) var(--rand)}
   .paket h2{font-size:clamp(36px,4.2vw,62px)}
-  .paket p{margin-top:var(--s4);max-width:33em;color:var(--obs-leise)}
+  .paket p{margin-top:var(--s4);max-width:33em;color:var(--stein)}
   .paket li{margin-top:var(--s5);max-width:33em}
   .paket h3{font-weight:600}
   .paket li p{margin-top:2px}
-  .paket .btn{margin-top:var(--s6);background:var(--obs-violett);color:var(--obs-hell)}
+  .paket .btn{margin-top:var(--s6);background:var(--obs-violett);color:var(--folie)}
   .paket .btn:hover{background:var(--obs-tief)}
-  .paket .vault{min-height:560px}
+  .paket .vault{min-height:560px;--v-grund:var(--papier)}
   .doppel li a{min-height:44px}
   @media(max-width:860px){.paket{grid-template-columns:minmax(0,1fr)}.paket>div:first-child{padding:72px 24px 24px}.paket .vault{min-height:0;height:430px;margin-bottom:24px}.paket .btn{width:100%}.vault{font-size:13px}.vault:is([data-stand=graph],[data-stand=streit]) .kopf{font-size:12px}}
 }

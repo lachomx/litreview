@@ -7,7 +7,7 @@
   if (!fig || !document.createElement("canvas").getContext) return;
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const BRASS = "255,255,255", PARCH = "214,198,255";
+  const BRASS = "74,22,102", PARCH = "122,78,150";
 
   // ---------- DOM ----------
   const box = document.createElement("div");
@@ -166,7 +166,7 @@
       const dim = shown >= 0 && !on ? 1 - 0.55 * focus : 1;
       const r = n.r * RS * (on ? 1 + 0.25 * focus : 1);
       const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4.5);
-      g.addColorStop(0, `rgba(${BRASS},${0.42 * pulse * k * dim})`);
+      g.addColorStop(0, `rgba(${BRASS},${0.24 * pulse * k * dim})`);
       g.addColorStop(1, `rgba(${BRASS},0)`);
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 4.5, 0, 6.283); ctx.fill();
       ctx.fillStyle = `rgba(${BRASS},${k * dim})`;
