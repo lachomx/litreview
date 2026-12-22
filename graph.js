@@ -1,26 +1,25 @@
-/* Interactive knowledge graph for the Obsidian section.
-   Replaces the static illustration with a canvas: studies appear on scroll,
+/* Interactive knowledge graph in the hero of obsidian.html (illustration).
+   Draws on a canvas: studies appear on load,
    links draw towards their topic, nodes drift, the pointer pushes them away,
-   hovering or tapping a topic highlights its studies. Without JS the <img> stays. */
+   hovering or tapping a topic highlights its studies. Without JS the violet field stays empty. */
 (() => {
   const fig = document.querySelector(".graph");
-  const img = fig && fig.querySelector("img");
-  if (!img || !document.createElement("canvas").getContext) return;
+  if (!fig || !document.createElement("canvas").getContext) return;
 
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const BRASS = "201,165,107", PARCH = "236,229,216";
+  const BRASS = "255,255,255", PARCH = "214,198,255";
 
   // ---------- DOM ----------
   const box = document.createElement("div");
   box.className = "graph-box";
   const canvas = document.createElement("canvas");
   canvas.setAttribute("role", "img");
-  canvas.setAttribute("aria-label", img.alt);
+  canvas.setAttribute("aria-label", fig.dataset.alt);
   const tip = document.createElement("div");
   tip.className = "graph-tip";
   tip.setAttribute("aria-hidden", "true");
   box.append(canvas, tip);
-  img.replaceWith(box);
+  fig.append(box);
   fig.classList.add("ist-interaktiv");
   const ctx = canvas.getContext("2d");
 
@@ -80,7 +79,7 @@
 
   // ---------- state ----------
   let W = 0, H = 0, S = 1, OX = 0, OY = 0, RS = 1, dpr = 1;
-  let progress = window.ScrollTrigger && !reduce ? 0 : 1;
+  let progress = reduce ? 1 : 0;
   let pointer = null, active = -1, shown = -1, focus = 0, visible = false, raf = 0, last = 0, time = 0;
   const clamp = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
   const ease = (v) => 1 - Math.pow(1 - v, 3);
@@ -108,6 +107,7 @@
 
   function step(dt) {
     time += dt;
+    progress = Math.min(1, progress + dt / 2.6);
     const R = 110 * RS;
     for (const n of nodes) {
       let tx = 0, ty = 0;
@@ -142,7 +142,7 @@
       if (k <= 0) continue;
       const ax = sx(e.a), ay = sy(e.a), bx = sx(e.b), by = sy(e.b);
       const on = inTopic(e);
-      const alpha = on ? 0.13 + 0.42 * focus : 0.13 * (1 - 0.7 * focus);
+      const alpha = on ? 0.3 + 0.5 * focus : 0.3 * (1 - 0.7 * focus);
       ctx.strokeStyle = `rgba(${on && focus > 0.05 ? BRASS : PARCH},${alpha})`;
       ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(ax + (bx - ax) * k, ay + (by - ay) * k); ctx.stroke();
     }
@@ -210,12 +210,5 @@
     kick();
   });
 
-  if (window.ScrollTrigger && !reduce) {
-    ScrollTrigger.create({
-      trigger: box, start: "top 85%", end: "bottom 60%",
-      onUpdate: (s) => { progress = s.progress; kick(); },
-      onLeave: () => { progress = 1; },
-    });
-  }
   resize();
 })();

@@ -1,0 +1,103 @@
+/* Obsidian-Seite: baut auf start.css auf, Palette in Obsidian-Violett */
+.einband.obs{
+  --violett:#6d3bd8;--violett-tief:#5a2bbd;--flieder:#c9b6ff;--hauch:#f1ecfd;--nacht:#1d1633;--fenster:#271e42;--rahmen:#40335f;--leise:#b3a7cf;
+  --papier:#fbfaff;--tinte:#1e1830;--stein:#625a78;--fuge:#dcd4ef;--leinen:#6d3bd8;--leinen-tief:#5a2bbd;--folie:#fff;--karte:#fff;--focus:#6d3bd8;--schatten:rgb(20 8 48/.45);
+}
+.obs nav .marke{color:inherit}
+.obs .held{position:relative;display:grid;grid-template-rows:auto 1fr;min-height:min(100svh,980px);background:var(--violett);color:var(--folie);overflow:hidden;--focus:var(--folie)}
+.obs .held>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;padding:0 0 56px var(--rand)}
+.obs .held h1{font:400 clamp(50px,6.6vw,112px)/1 var(--f-caslon-d);letter-spacing:-.025em}
+.obs .held p{margin-top:var(--s5);max-width:27em;font-size:18px;line-height:1.6}
+.obs .aktion{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s4) var(--s5);margin-top:var(--s6)}
+.obs .aktion a:not(.btn){min-height:44px;display:inline-flex;align-items:center}
+.obs .btn.hell{background:var(--folie);color:var(--violett-tief)}
+.obs .btn.hell:hover{background:var(--hauch)}
+.obs .graph{position:relative;height:min(76svh,780px);min-height:420px}
+.obs .graph-box{position:absolute;inset:0;touch-action:pan-y}
+.obs .graph-box canvas{display:block;width:100%;height:100%}
+.obs .graph-tip{position:absolute;left:0;top:0;opacity:0;transform:translate(-50%,calc(-100% - 20px));padding:7px 12px;border-radius:4px;background:var(--nacht);color:var(--folie);font-size:14px;line-height:1.3;white-space:nowrap;pointer-events:none}
+.obs .graph figcaption{position:absolute;right:var(--rand);bottom:0;font-size:14px;color:var(--folie)}
+
+/* Aufbau: Text scrollt, das Fenster bleibt stehen */
+.obs .aufbau{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);padding:0 var(--rand);background:var(--nacht);color:var(--folie);--focus:var(--flieder)}
+.obs .schritt{min-height:88svh;display:flex;flex-direction:column;justify-content:center;opacity:.38;transition:opacity .35s var(--ease-out)}
+.obs .schritt.an{opacity:1}
+.obs .schritt h2{font-size:clamp(34px,3.7vw,56px)}
+.obs .schritt p{margin-top:var(--s4);max-width:25em;color:var(--leise)}
+.obs .buehnenbild{position:sticky;top:10svh;height:80svh;max-height:760px;display:flex;flex-direction:column;border-radius:10px;background:var(--fenster);box-shadow:0 0 0 1px var(--rahmen);overflow:hidden}
+.obs .fensterkopf{flex:none;display:flex;justify-content:space-between;gap:var(--s4);padding:14px 20px;border-bottom:1px solid var(--rahmen);font-size:15px;line-height:1.3}
+.obs .fensterkopf small{white-space:nowrap;font-size:14px;color:var(--leise)}
+.obs .buehnenbild .vault{flex:1;min-height:0}
+.obs .behauptung{position:absolute;right:20px;top:66px;width:min(330px,calc(100% - 40px));padding:18px 20px;border-radius:6px;background:var(--folie);color:var(--tinte);font-size:15px;line-height:1.5;opacity:0;transform:translateY(8px);transition:opacity .35s .5s var(--ease-out),transform .35s .5s var(--ease-out);pointer-events:none}
+.obs .behauptung.da{opacity:1;transform:none}
+.obs .behauptung b{font-weight:600}
+.obs .behauptung dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin-top:10px}
+.obs .behauptung dt{color:var(--stein)}
+.obs .behauptung dd{color:var(--violett-tief)}
+
+/* Fragen */
+.obs .fragen-an{padding:clamp(88px,10vw,152px) var(--rand);background:var(--hauch)}
+.obs .fragen-an>header{max-width:46em;margin-bottom:clamp(36px,4vw,60px)}
+.obs .fragen-an>header p{margin-top:var(--s4);max-width:36em}
+.obs .gespraech{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:10px;overflow:hidden;background:var(--karte);box-shadow:0 0 0 1px var(--fuge)}
+.obs .gespraech>div:first-child{padding:clamp(20px,2.6vw,36px);min-height:600px}
+.obs .fragenliste{display:grid;gap:8px}
+.obs .fragenliste button{min-height:48px;padding:11px 16px;border-radius:6px;text-align:left;line-height:1.4;box-shadow:inset 0 0 0 1px var(--fuge);transition:background-color .18s,color .18s}
+.obs .fragenliste button:hover{background:var(--hauch)}
+.obs .fragenliste button[aria-pressed=true]{background:var(--violett);color:var(--folie);box-shadow:none}
+.obs .antwort{margin-top:var(--s5);display:grid;gap:var(--s3);font-size:16px;line-height:1.6}
+.obs .antwort[hidden]{display:none}
+.obs .antwort h3{font:600 16px/1.4 var(--f-hanken)}
+.obs .antwort [data-id]{color:var(--violett-tief);font-weight:600}
+.obs .antwort .w{opacity:0;transition:opacity .16s linear}
+.obs .antwort .w.da{opacity:1}
+.obs .gespraech .vault{background:var(--fenster);min-height:480px}
+.obs .fragen-an>.unter{margin-top:var(--s4);font-size:15px;color:var(--stein)}
+
+/* Eine echte Notiz */
+.obs .eine-notiz{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(40px,6vw,112px);align-items:start;padding:clamp(88px,10vw,152px) var(--rand)}
+.obs .eine-notiz header p{margin-top:var(--s4);max-width:26em}
+.obs .blattnotiz{border-radius:10px;overflow:hidden;background:var(--karte);box-shadow:0 0 0 1px var(--fuge),0 30px 60px -36px var(--schatten)}
+.obs .blattnotiz>p:first-child{padding:14px 28px;border-bottom:1px solid var(--fuge);font-size:15px;color:var(--stein)}
+.obs .blattnotiz>div{padding:clamp(22px,3vw,40px) clamp(20px,3vw,40px) clamp(26px,3vw,44px)}
+.obs .blattnotiz h3{font:400 clamp(25px,2.3vw,33px)/1.2 var(--f-caslon)}
+.obs .blattnotiz dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px 16px;margin:var(--s5) 0;padding:var(--s4) 0;border-block:1px solid var(--fuge);font-size:15px}
+.obs .blattnotiz dt{color:var(--stein)}
+.obs .blattnotiz dd,.obs .blattnotiz dt{transition:opacity .4s var(--ease-out),transform .4s var(--ease-out);transition-delay:calc(var(--i)*110ms)}
+.obs .wartet dd,.obs .wartet dt{opacity:0;transform:translateX(-10px)}
+.obs .blattnotiz .marke-basis{justify-self:start;padding:1px 10px;border-radius:4px;background:var(--violett);color:var(--folie)}
+.obs .blattnotiz div>p+p{margin-top:var(--s3)}
+
+/* Grenzen und Voraussetzungen */
+.obs .regeln{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);padding:0 var(--rand) clamp(88px,10vw,152px)}
+.obs .regeln h2{font-size:clamp(34px,3.8vw,56px)}
+.obs .regeln p{margin-top:var(--s4);max-width:33em}
+.obs .regeln dt{margin-top:var(--s5);font-weight:600}
+.obs .regeln dd{max-width:33em}
+.obs .ende{background:var(--violett);color:var(--folie);text-align:center;padding:clamp(88px,11vw,168px) 0 0;--focus:var(--folie)}
+.obs .ende h2{padding:0 var(--rand);font-size:clamp(42px,5.6vw,88px)}
+.obs .ende>p{margin:var(--s5) auto var(--s6);padding:0 24px;max-width:36em}
+.obs .ende .links{padding-top:clamp(88px,10vw,144px);padding-bottom:56px}
+.obs .ende .aktion{justify-content:center;margin:0}
+
+@media(max-width:899px){
+  .einband.obs{--rand:24px}
+  .obs .held>div{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:space-between;padding:12px 24px 24px}
+  .obs .graph{height:52svh;min-height:300px;margin:0 -14px}
+  .obs .graph figcaption{right:14px}
+  .obs nav{padding-left:24px}
+  .obs .graph-tip{font-size:13px}
+  .obs .aufbau{grid-template-columns:minmax(0,1fr);gap:0;padding:0 12px}
+  .obs .buehnenbild{order:-1;z-index:1;top:8px;height:58svh}
+  .obs .schritte{padding:0 12px 12svh}
+  .obs .schritt{min-height:62svh;justify-content:flex-end;padding-bottom:4svh}
+  .obs .schritt:not(.an){opacity:.2}
+  .obs .schritte{margin-top:-14svh}
+  .obs .behauptung{left:10px;right:10px;top:auto;bottom:10px;width:auto;padding:12px 14px;font-size:14px;line-height:1.4}
+  .obs .gespraech{grid-template-columns:minmax(0,1fr)}
+  .obs .gespraech .vault{min-height:0;height:400px}
+  .obs .gespraech>div:first-child{min-height:640px}
+  .obs .eine-notiz,.obs .regeln{grid-template-columns:minmax(0,1fr)}
+  .obs .blattnotiz dl{grid-template-columns:6em minmax(0,1fr)}
+  .obs .ende .links{justify-content:flex-start;text-align:left}
+}
